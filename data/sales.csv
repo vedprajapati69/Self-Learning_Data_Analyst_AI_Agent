@@ -1,0 +1,1201 @@
+date,product,category,quantity,unit_price,revenue
+2026-01-01,Laptop Pro,Computing,48,84610.0,4061280.0
+2026-01-01,Laptop Air,Computing,14,30056.0,420784.0
+2026-01-01,Gaming Laptop,Computing,41,117739.0,4827299.0
+2026-01-01,Chromebook,Computing,20,4705.0,94100.0
+2026-01-01,Desktop PC,Computing,52,4278.0,222456.0
+2026-01-01,Monitor 24,Computing,35,72226.0,2527910.0
+2026-01-01,Monitor 27,Computing,58,106893.0,6199794.0
+2026-01-01,Mechanical Keyboard,Computing,21,92306.0,1938426.0
+2026-01-01,Wireless Keyboard,Computing,11,100872.0,1109592.0
+2026-01-01,Gaming Mouse,Computing,40,47852.0,1914080.0
+2026-01-01,Wireless Mouse,Computing,35,6495.0,227325.0
+2026-01-01,Webcam HD,Computing,27,50415.0,1361205.0
+2026-01-01,USB Microphone,Computing,30,81870.0,2456100.0
+2026-01-01,Headphones,Computing,43,93149.0,4005407.0
+2026-01-01,Gaming Headset,Computing,54,38730.0,2091420.0
+2026-01-01,Bluetooth Speaker,Computing,36,14038.0,505368.0
+2026-01-01,Soundbar,Computing,26,48619.0,1264094.0
+2026-01-01,Smartphone Pro,Mobile & Audio,50,35793.0,1789650.0
+2026-01-01,Smartphone Lite,Mobile & Audio,42,80640.0,3386880.0
+2026-01-01,Budget Smartphone,Mobile & Audio,27,22217.0,599859.0
+2026-01-01,Tablet Pro,Mobile & Audio,22,84686.0,1863092.0
+2026-01-01,Tablet Air,Mobile & Audio,9,111274.0,1001466.0
+2026-01-01,Smartwatch,Mobile & Audio,29,5007.0,145203.0
+2026-01-01,Fitness Band,Mobile & Audio,46,28453.0,1308838.0
+2026-01-01,Wireless Earbuds,Mobile & Audio,35,42045.0,1471575.0
+2026-01-01,Power Bank,Mobile & Audio,20,85059.0,1701180.0
+2026-01-01,Fast Charger,Accessories,24,98447.0,2362728.0
+2026-01-01,USB-C Cable,Accessories,30,56955.0,1708650.0
+2026-01-01,HDMI Cable,Accessories,13,18931.0,246103.0
+2026-01-01,External SSD,Accessories,40,113666.0,4546640.0
+2026-01-01,External HDD,Accessories,11,89992.0,989912.0
+2026-01-01,USB Flash Drive,Accessories,36,78904.0,2840544.0
+2026-01-01,Memory Card,Accessories,8,73312.0,586496.0
+2026-01-01,WiFi Router,Accessories,42,15814.0,664188.0
+2026-01-01,Mesh Router,Accessories,13,101541.0,1320033.0
+2026-01-01,Network Switch,Accessories,69,21530.0,1485570.0
+2026-01-01,Printer,Office & Imaging,40,95129.0,3805160.0
+2026-01-01,Ink Cartridge,Office & Imaging,62,67342.0,4175204.0
+2026-01-01,Laser Printer,Office & Imaging,39,111119.0,4333641.0
+2026-01-01,Scanner,Office & Imaging,45,49809.0,2241405.0
+2026-01-01,Projector,Office & Imaging,41,70314.0,2882874.0
+2026-01-01,Projector Screen,Office & Imaging,32,3352.0,107264.0
+2026-01-01,Graphics Tablet,Office & Imaging,18,109808.0,1976544.0
+2026-01-01,Digital Camera,Office & Imaging,10,115882.0,1158820.0
+2026-01-01,Action Camera,Office & Imaging,71,64499.0,4579429.0
+2026-01-01,Camera Lens,Office & Imaging,47,101179.0,4755413.0
+2026-01-01,Tripod,Office & Imaging,43,72863.0,3133109.0
+2026-01-01,Camera Bag,Office & Imaging,64,56261.0,3600704.0
+2026-01-01,Smart TV 43,Office & Imaging,47,96473.0,4534231.0
+2026-01-01,Smart TV 55,Home Entertainment,38,88839.0,3375882.0
+2026-01-01,Smart TV 65,Home Entertainment,18,59977.0,1079586.0
+2026-01-01,Streaming Stick,Home Entertainment,21,3557.0,74697.0
+2026-01-01,Game Console,Home Entertainment,39,1742.0,67938.0
+2026-01-01,Gaming Controller,Home Entertainment,56,9634.0,539504.0
+2026-01-01,VR Headset,Home Entertainment,47,68191.0,3204977.0
+2026-01-01,Office Chair,Home Entertainment,70,71478.0,5003460.0
+2026-01-01,Gaming Chair,Home Entertainment,54,76325.0,4121550.0
+2026-01-01,Standing Desk,Furniture & Lighting,13,54154.0,704002.0
+2026-01-01,Study Desk,Furniture & Lighting,38,47238.0,1795044.0
+2026-01-01,Bookshelf,Furniture & Lighting,69,7900.0,545100.0
+2026-01-01,Desk Lamp,Furniture & Lighting,30,8744.0,262320.0
+2026-01-01,Table Lamp,Furniture & Lighting,19,15122.0,287318.0
+2026-01-01,Ceiling Light,Furniture & Lighting,23,19173.0,440979.0
+2026-01-01,Smart Bulb,Furniture & Lighting,37,115420.0,4270540.0
+2026-01-01,Air Purifier,Home Appliances,10,112993.0,1129930.0
+2026-01-01,Air Cooler,Home Appliances,58,71655.0,4155990.0
+2026-01-01,Electric Fan,Home Appliances,16,99571.0,1593136.0
+2026-01-01,Room Heater,Home Appliances,35,63892.0,2236220.0
+2026-01-01,Microwave Oven,Home Appliances,28,22379.0,626612.0
+2026-01-01,Electric Kettle,Home Appliances,24,103569.0,2485656.0
+2026-01-01,Coffee Maker,Home Appliances,42,96548.0,4055016.0
+2026-01-01,Blender,Home Appliances,22,64588.0,1420936.0
+2026-01-01,Mixer Grinder,Home Appliances,34,8465.0,287810.0
+2026-01-01,Toaster,Home Appliances,42,41904.0,1759968.0
+2026-01-01,Rice Cooker,Home Appliances,11,112567.0,1238237.0
+2026-01-01,Air Fryer,Home Appliances,11,11300.0,124300.0
+2026-01-01,Refrigerator,Home Appliances,27,89301.0,2411127.0
+2026-01-01,Washing Machine,Home Appliances,43,117491.0,5052113.0
+2026-01-01,Dishwasher,Home Appliances,48,81983.0,3935184.0
+2026-01-01,Vacuum Cleaner,Home Appliances,20,69322.0,1386440.0
+2026-01-01,Robot Vacuum,Home Appliances,22,94672.0,2082784.0
+2026-01-01,Water Purifier,Home Appliances,33,88839.0,2931687.0
+2026-01-01,Iron,Personal Care & Fitness,7,99348.0,695436.0
+2026-01-01,Hair Dryer,Personal Care & Fitness,11,74592.0,820512.0
+2026-01-01,Hair Straightener,Personal Care & Fitness,60,67107.0,4026420.0
+2026-01-01,Electric Shaver,Personal Care & Fitness,27,9816.0,265032.0
+2026-01-01,Trimmer,Personal Care & Fitness,47,58233.0,2736951.0
+2026-01-01,Fitness Treadmill,Personal Care & Fitness,7,106588.0,746116.0
+2026-01-01,Exercise Bike,Personal Care & Fitness,41,73492.0,3013172.0
+2026-01-01,Yoga Mat,Personal Care & Fitness,15,115897.0,1738455.0
+2026-01-01,Dumbbell Set,Personal Care & Fitness,22,98110.0,2158420.0
+2026-01-01,Bluetooth Tracker,Personal Care & Fitness,21,28407.0,596547.0
+2026-01-01,Smart Doorbell,Personal Care & Fitness,34,112592.0,3828128.0
+2026-01-01,Security Camera,Personal Care & Fitness,12,119834.0,1438008.0
+2026-01-01,Smart Lock,Personal Care & Fitness,7,109504.0,766528.0
+2026-01-01,Power Strip,Smart Home,20,17946.0,358920.0
+2026-01-01,Surge Protector,Smart Home,33,58712.0,1937496.0
+2026-01-01,Laptop Stand,Smart Home,64,15463.0,989632.0
+2026-01-01,Phone Stand,Smart Home,55,20336.0,1118480.0
+2026-01-01,Desk Organizer,Smart Home,13,73220.0,951860.0
+2026-02-01,Laptop Pro,Computing,60,49493.27,2969596.2
+2026-02-01,Laptop Air,Computing,20,6140.44,122808.8
+2026-02-01,Gaming Laptop,Computing,53,88793.1,4706034.3
+2026-02-01,Chromebook,Computing,46,116730.99,5369625.54
+2026-02-01,Desktop PC,Computing,70,32400.94,2268065.8
+2026-02-01,Monitor 24,Computing,7,24443.42,171103.94
+2026-02-01,Monitor 27,Computing,34,45082.07,1532790.38
+2026-02-01,Mechanical Keyboard,Computing,19,115881.81,2201754.39
+2026-02-01,Wireless Keyboard,Computing,32,105616.03,3379712.96
+2026-02-01,Gaming Mouse,Computing,20,114703.88,2294077.6
+2026-02-01,Wireless Mouse,Computing,60,61758.29,3705497.4
+2026-02-01,Webcam HD,Computing,41,30886.58,1266349.78
+2026-02-01,USB Microphone,Computing,12,44227.27,530727.24
+2026-02-01,Headphones,Computing,35,37768.84,1321909.4
+2026-02-01,Gaming Headset,Computing,53,112832.76,5980136.28
+2026-02-01,Bluetooth Speaker,Computing,17,118018.71,2006318.07
+2026-02-01,Soundbar,Computing,41,35793.4,1467529.4
+2026-02-01,Smartphone Pro,Mobile & Audio,33,97908.34,3230975.22
+2026-02-01,Smartphone Lite,Mobile & Audio,61,68289.83,4165679.63
+2026-02-01,Budget Smartphone,Mobile & Audio,27,34379.69,928251.63
+2026-02-01,Tablet Pro,Mobile & Audio,56,107902.81,6042557.36
+2026-02-01,Tablet Air,Mobile & Audio,27,98871.86,2669540.22
+2026-02-01,Smartwatch,Mobile & Audio,40,89514.82,3580592.8
+2026-02-01,Fitness Band,Mobile & Audio,56,112720.03,6312321.68
+2026-02-01,Wireless Earbuds,Mobile & Audio,25,41958.21,1048955.25
+2026-02-01,Power Bank,Mobile & Audio,17,40078.68,681337.56
+2026-02-01,Fast Charger,Accessories,53,51260.49,2716805.97
+2026-02-01,USB-C Cable,Accessories,43,76110.31,3272743.33
+2026-02-01,HDMI Cable,Accessories,34,41007.0,1394238.0
+2026-02-01,External SSD,Accessories,33,81506.33,2689708.89
+2026-02-01,External HDD,Accessories,38,90088.2,3423351.6
+2026-02-01,USB Flash Drive,Accessories,40,106822.32,4272892.8
+2026-02-01,Memory Card,Accessories,41,69383.53,2844724.73
+2026-02-01,WiFi Router,Accessories,22,110155.63,2423423.86
+2026-02-01,Mesh Router,Accessories,13,30761.13,399894.69
+2026-02-01,Network Switch,Accessories,47,33541.91,1576469.77
+2026-02-01,Printer,Office & Imaging,61,10467.39,638510.79
+2026-02-01,Ink Cartridge,Office & Imaging,29,26699.65,774289.85
+2026-02-01,Laser Printer,Office & Imaging,40,33015.45,1320618.0
+2026-02-01,Scanner,Office & Imaging,51,101006.87,5151350.37
+2026-02-01,Projector,Office & Imaging,61,56992.17,3476522.37
+2026-02-01,Projector Screen,Office & Imaging,36,69511.09,2502399.24
+2026-02-01,Graphics Tablet,Office & Imaging,16,112756.83,1804109.28
+2026-02-01,Digital Camera,Office & Imaging,40,89444.98,3577799.2
+2026-02-01,Action Camera,Office & Imaging,47,101625.32,4776390.04
+2026-02-01,Camera Lens,Office & Imaging,62,119197.91,7390270.42
+2026-02-01,Tripod,Office & Imaging,56,60339.57,3379015.92
+2026-02-01,Camera Bag,Office & Imaging,23,60322.41,1387415.43
+2026-02-01,Smart TV 43,Office & Imaging,37,37759.45,1397099.65
+2026-02-01,Smart TV 55,Home Entertainment,11,32451.25,356963.75
+2026-02-01,Smart TV 65,Home Entertainment,28,31821.2,890993.6
+2026-02-01,Streaming Stick,Home Entertainment,19,11441.39,217386.41
+2026-02-01,Game Console,Home Entertainment,10,21152.84,211528.4
+2026-02-01,Gaming Controller,Home Entertainment,27,44749.34,1208232.18
+2026-02-01,VR Headset,Home Entertainment,64,111210.88,7117496.32
+2026-02-01,Office Chair,Home Entertainment,63,92449.76,5824334.88
+2026-02-01,Gaming Chair,Home Entertainment,59,51272.72,3025090.48
+2026-02-01,Standing Desk,Furniture & Lighting,67,100639.2,6742826.4
+2026-02-01,Study Desk,Furniture & Lighting,51,56449.46,2878922.46
+2026-02-01,Bookshelf,Furniture & Lighting,32,81343.95,2603006.4
+2026-02-01,Desk Lamp,Furniture & Lighting,27,58636.59,1583187.93
+2026-02-01,Table Lamp,Furniture & Lighting,44,91340.37,4018976.28
+2026-02-01,Ceiling Light,Furniture & Lighting,66,63227.32,4173003.12
+2026-02-01,Smart Bulb,Furniture & Lighting,42,4414.63,185414.46
+2026-02-01,Air Purifier,Home Appliances,28,4379.24,122618.72
+2026-02-01,Air Cooler,Home Appliances,21,61788.72,1297563.12
+2026-02-01,Electric Fan,Home Appliances,28,28879.38,808622.64
+2026-02-01,Room Heater,Home Appliances,68,50955.21,3464954.28
+2026-02-01,Microwave Oven,Home Appliances,29,34458.44,999294.76
+2026-02-01,Electric Kettle,Home Appliances,59,71915.37,4243006.83
+2026-02-01,Coffee Maker,Home Appliances,66,86533.61,5711218.26
+2026-02-01,Blender,Home Appliances,19,100202.68,1903850.92
+2026-02-01,Mixer Grinder,Home Appliances,18,3520.7,63372.6
+2026-02-01,Toaster,Home Appliances,57,89141.67,5081075.19
+2026-02-01,Rice Cooker,Home Appliances,25,93297.86,2332446.5
+2026-02-01,Air Fryer,Home Appliances,43,81957.13,3524156.59
+2026-02-01,Refrigerator,Home Appliances,21,108993.69,2288867.49
+2026-02-01,Washing Machine,Home Appliances,42,4243.86,178242.12
+2026-02-01,Dishwasher,Home Appliances,44,50539.4,2223733.6
+2026-02-01,Vacuum Cleaner,Home Appliances,40,79611.27,3184450.8
+2026-02-01,Robot Vacuum,Home Appliances,60,93711.04,5622662.4
+2026-02-01,Water Purifier,Home Appliances,65,107107.08,6961960.2
+2026-02-01,Iron,Personal Care & Fitness,33,6246.12,206121.96
+2026-02-01,Hair Dryer,Personal Care & Fitness,22,9961.85,219160.7
+2026-02-01,Hair Straightener,Personal Care & Fitness,12,56825.28,681903.36
+2026-02-01,Electric Shaver,Personal Care & Fitness,55,48973.57,2693546.35
+2026-02-01,Trimmer,Personal Care & Fitness,50,21092.47,1054623.5
+2026-02-01,Fitness Treadmill,Personal Care & Fitness,61,86834.91,5296929.51
+2026-02-01,Exercise Bike,Personal Care & Fitness,35,103586.83,3625539.05
+2026-02-01,Yoga Mat,Personal Care & Fitness,52,79164.14,4116535.28
+2026-02-01,Dumbbell Set,Personal Care & Fitness,30,12270.67,368120.1
+2026-02-01,Bluetooth Tracker,Personal Care & Fitness,44,62546.03,2752025.32
+2026-02-01,Smart Doorbell,Personal Care & Fitness,23,4617.62,106205.26
+2026-02-01,Security Camera,Personal Care & Fitness,21,28897.24,606842.04
+2026-02-01,Smart Lock,Personal Care & Fitness,54,117804.89,6361464.06
+2026-02-01,Power Strip,Smart Home,16,2157.16,34514.56
+2026-02-01,Surge Protector,Smart Home,42,96237.17,4041961.14
+2026-02-01,Laptop Stand,Smart Home,48,92427.74,4436531.52
+2026-02-01,Phone Stand,Smart Home,21,105281.74,2210916.54
+2026-02-01,Desk Organizer,Smart Home,47,92264.2,4336417.4
+2026-03-01,Laptop Pro,Computing,29,64502.57,1870574.53
+2026-03-01,Laptop Air,Computing,31,101184.28,3136712.68
+2026-03-01,Gaming Laptop,Computing,19,37006.09,703115.71
+2026-03-01,Chromebook,Computing,55,26548.94,1460191.7
+2026-03-01,Desktop PC,Computing,18,103793.01,1868274.18
+2026-03-01,Monitor 24,Computing,51,65439.71,3337425.21
+2026-03-01,Monitor 27,Computing,61,71506.12,4361873.32
+2026-03-01,Mechanical Keyboard,Computing,28,26738.66,748682.48
+2026-03-01,Wireless Keyboard,Computing,14,2736.91,38316.74
+2026-03-01,Gaming Mouse,Computing,58,8157.37,473127.46
+2026-03-01,Wireless Mouse,Computing,34,87449.16,2973271.44
+2026-03-01,Webcam HD,Computing,37,2472.52,91483.24
+2026-03-01,USB Microphone,Computing,10,46162.99,461629.9
+2026-03-01,Headphones,Computing,52,116514.68,6058763.36
+2026-03-01,Gaming Headset,Computing,50,66051.56,3302578.0
+2026-03-01,Bluetooth Speaker,Computing,49,20986.46,1028336.54
+2026-03-01,Soundbar,Computing,15,12440.38,186605.7
+2026-03-01,Smartphone Pro,Mobile & Audio,60,56908.23,3414493.8
+2026-03-01,Smartphone Lite,Mobile & Audio,40,105102.17,4204086.8
+2026-03-01,Budget Smartphone,Mobile & Audio,32,41198.11,1318339.52
+2026-03-01,Tablet Pro,Mobile & Audio,73,83169.52,6071374.96
+2026-03-01,Tablet Air,Mobile & Audio,19,102408.91,1945769.29
+2026-03-01,Smartwatch,Mobile & Audio,19,11609.32,220577.08
+2026-03-01,Fitness Band,Mobile & Audio,38,21531.88,818211.44
+2026-03-01,Wireless Earbuds,Mobile & Audio,20,63561.09,1271221.8
+2026-03-01,Power Bank,Mobile & Audio,32,39032.93,1249053.76
+2026-03-01,Fast Charger,Accessories,63,32579.14,2052485.82
+2026-03-01,USB-C Cable,Accessories,60,80434.27,4826056.2
+2026-03-01,HDMI Cable,Accessories,43,16260.26,699191.18
+2026-03-01,External SSD,Accessories,10,36855.4,368554.0
+2026-03-01,External HDD,Accessories,60,106704.04,6402242.4
+2026-03-01,USB Flash Drive,Accessories,39,39523.19,1541404.41
+2026-03-01,Memory Card,Accessories,25,94557.29,2363932.25
+2026-03-01,WiFi Router,Accessories,39,67037.71,2614470.69
+2026-03-01,Mesh Router,Accessories,42,59265.7,2489159.4
+2026-03-01,Network Switch,Accessories,56,12985.4,727182.4
+2026-03-01,Printer,Office & Imaging,10,78295.94,782959.4
+2026-03-01,Ink Cartridge,Office & Imaging,37,91997.32,3403900.84
+2026-03-01,Laser Printer,Office & Imaging,42,101449.43,4260876.06
+2026-03-01,Scanner,Office & Imaging,44,37833.44,1664671.36
+2026-03-01,Projector,Office & Imaging,12,110185.41,1322224.92
+2026-03-01,Projector Screen,Office & Imaging,44,55409.42,2438014.48
+2026-03-01,Graphics Tablet,Office & Imaging,51,22314.26,1138027.26
+2026-03-01,Digital Camera,Office & Imaging,64,91007.73,5824494.72
+2026-03-01,Action Camera,Office & Imaging,25,5741.62,143540.5
+2026-03-01,Camera Lens,Office & Imaging,36,16619.45,598300.2
+2026-03-01,Tripod,Office & Imaging,55,113242.14,6228317.7
+2026-03-01,Camera Bag,Office & Imaging,20,62726.13,1254522.6
+2026-03-01,Smart TV 43,Office & Imaging,47,85103.22,3999851.34
+2026-03-01,Smart TV 55,Home Entertainment,38,7685.83,292061.54
+2026-03-01,Smart TV 65,Home Entertainment,51,39444.23,2011655.73
+2026-03-01,Streaming Stick,Home Entertainment,50,4762.63,238131.5
+2026-03-01,Game Console,Home Entertainment,36,95216.15,3427781.4
+2026-03-01,Gaming Controller,Home Entertainment,68,54970.53,3737996.04
+2026-03-01,VR Headset,Home Entertainment,53,63635.95,3372705.35
+2026-03-01,Office Chair,Home Entertainment,26,68634.32,1784492.32
+2026-03-01,Gaming Chair,Home Entertainment,43,37461.06,1610825.58
+2026-03-01,Standing Desk,Furniture & Lighting,16,33522.2,536355.2
+2026-03-01,Study Desk,Furniture & Lighting,57,81364.65,4637785.05
+2026-03-01,Bookshelf,Furniture & Lighting,64,10131.96,648445.44
+2026-03-01,Desk Lamp,Furniture & Lighting,37,47072.47,1741681.39
+2026-03-01,Table Lamp,Furniture & Lighting,29,1157.0,33553.0
+2026-03-01,Ceiling Light,Furniture & Lighting,43,79880.91,3434879.13
+2026-03-01,Smart Bulb,Furniture & Lighting,28,60880.89,1704664.92
+2026-03-01,Air Purifier,Home Appliances,41,103442.1,4241126.1
+2026-03-01,Air Cooler,Home Appliances,47,116577.41,5479138.27
+2026-03-01,Electric Fan,Home Appliances,55,51863.28,2852480.4
+2026-03-01,Room Heater,Home Appliances,59,43878.63,2588839.17
+2026-03-01,Microwave Oven,Home Appliances,54,51863.69,2800639.26
+2026-03-01,Electric Kettle,Home Appliances,44,89661.8,3945119.2
+2026-03-01,Coffee Maker,Home Appliances,42,17781.87,746838.54
+2026-03-01,Blender,Home Appliances,31,14459.49,448244.19
+2026-03-01,Mixer Grinder,Home Appliances,16,61324.84,981197.44
+2026-03-01,Toaster,Home Appliances,11,90009.85,990108.35
+2026-03-01,Rice Cooker,Home Appliances,50,36253.31,1812665.5
+2026-03-01,Air Fryer,Home Appliances,65,11729.71,762431.15
+2026-03-01,Refrigerator,Home Appliances,29,72255.9,2095421.1
+2026-03-01,Washing Machine,Home Appliances,63,120957.37,7620314.31
+2026-03-01,Dishwasher,Home Appliances,50,82716.07,4135803.5
+2026-03-01,Vacuum Cleaner,Home Appliances,48,40002.71,1920130.08
+2026-03-01,Robot Vacuum,Home Appliances,58,14152.61,820851.38
+2026-03-01,Water Purifier,Home Appliances,30,59836.76,1795102.8
+2026-03-01,Iron,Personal Care & Fitness,10,6962.72,69627.2
+2026-03-01,Hair Dryer,Personal Care & Fitness,23,51075.45,1174735.35
+2026-03-01,Hair Straightener,Personal Care & Fitness,17,77260.35,1313425.95
+2026-03-01,Electric Shaver,Personal Care & Fitness,33,11465.38,378357.54
+2026-03-01,Trimmer,Personal Care & Fitness,40,33172.88,1326915.2
+2026-03-01,Fitness Treadmill,Personal Care & Fitness,34,63027.45,2142933.3
+2026-03-01,Exercise Bike,Personal Care & Fitness,41,2106.08,86349.28
+2026-03-01,Yoga Mat,Personal Care & Fitness,11,91980.65,1011787.15
+2026-03-01,Dumbbell Set,Personal Care & Fitness,28,47919.64,1341749.92
+2026-03-01,Bluetooth Tracker,Personal Care & Fitness,40,58147.47,2325898.8
+2026-03-01,Smart Doorbell,Personal Care & Fitness,61,27986.93,1707202.73
+2026-03-01,Security Camera,Personal Care & Fitness,30,32574.77,977243.1
+2026-03-01,Smart Lock,Personal Care & Fitness,76,94198.42,7159079.92
+2026-03-01,Power Strip,Smart Home,48,53639.57,2574699.36
+2026-03-01,Surge Protector,Smart Home,12,106139.01,1273668.12
+2026-03-01,Laptop Stand,Smart Home,72,100923.11,7266463.92
+2026-03-01,Phone Stand,Smart Home,50,105957.71,5297885.5
+2026-03-01,Desk Organizer,Smart Home,43,30363.55,1305632.65
+2026-04-01,Laptop Pro,Computing,55,104571.35,5751424.25
+2026-04-01,Laptop Air,Computing,70,19537.34,1367613.8
+2026-04-01,Gaming Laptop,Computing,32,6139.46,196462.72
+2026-04-01,Chromebook,Computing,15,50954.77,764321.55
+2026-04-01,Desktop PC,Computing,18,45744.68,823404.24
+2026-04-01,Monitor 24,Computing,70,107969.07,7557834.9
+2026-04-01,Monitor 27,Computing,57,70306.09,4007447.13
+2026-04-01,Mechanical Keyboard,Computing,79,115153.09,9097094.11
+2026-04-01,Wireless Keyboard,Computing,54,103996.82,5615828.28
+2026-04-01,Gaming Mouse,Computing,66,10896.61,719176.26
+2026-04-01,Wireless Mouse,Computing,71,93703.76,6652966.96
+2026-04-01,Webcam HD,Computing,28,117370.35,3286369.8
+2026-04-01,USB Microphone,Computing,39,53337.65,2080168.35
+2026-04-01,Headphones,Computing,49,51334.61,2515395.89
+2026-04-01,Gaming Headset,Computing,68,53379.98,3629838.64
+2026-04-01,Bluetooth Speaker,Computing,9,91529.89,823769.01
+2026-04-01,Soundbar,Computing,45,76597.69,3446896.05
+2026-04-01,Smartphone Pro,Mobile & Audio,43,9481.04,407684.72
+2026-04-01,Smartphone Lite,Mobile & Audio,14,42194.67,590725.38
+2026-04-01,Budget Smartphone,Mobile & Audio,36,5839.91,210236.76
+2026-04-01,Tablet Pro,Mobile & Audio,16,33309.31,532948.96
+2026-04-01,Tablet Air,Mobile & Audio,61,51661.8,3151369.8
+2026-04-01,Smartwatch,Mobile & Audio,61,74028.56,4515742.16
+2026-04-01,Fitness Band,Mobile & Audio,16,120786.38,1932582.08
+2026-04-01,Wireless Earbuds,Mobile & Audio,66,84213.06,5558061.96
+2026-04-01,Power Bank,Mobile & Audio,37,94167.06,3484181.22
+2026-04-01,Fast Charger,Accessories,16,33445.31,535124.96
+2026-04-01,USB-C Cable,Accessories,76,50880.45,3866914.2
+2026-04-01,HDMI Cable,Accessories,23,9023.56,207541.88
+2026-04-01,External SSD,Accessories,14,117784.47,1648982.58
+2026-04-01,External HDD,Accessories,62,88626.08,5494816.96
+2026-04-01,USB Flash Drive,Accessories,18,107044.6,1926802.8
+2026-04-01,Memory Card,Accessories,59,28196.95,1663620.05
+2026-04-01,WiFi Router,Accessories,60,79577.54,4774652.4
+2026-04-01,Mesh Router,Accessories,70,104511.72,7315820.4
+2026-04-01,Network Switch,Accessories,20,39133.86,782677.2
+2026-04-01,Printer,Office & Imaging,17,73488.79,1249309.43
+2026-04-01,Ink Cartridge,Office & Imaging,8,116215.18,929721.44
+2026-04-01,Laser Printer,Office & Imaging,25,106818.14,2670453.5
+2026-04-01,Scanner,Office & Imaging,56,36199.63,2027179.28
+2026-04-01,Projector,Office & Imaging,39,16458.12,641866.68
+2026-04-01,Projector Screen,Office & Imaging,14,50091.23,701277.22
+2026-04-01,Graphics Tablet,Office & Imaging,11,31554.99,347104.89
+2026-04-01,Digital Camera,Office & Imaging,40,126387.89,5055515.6
+2026-04-01,Action Camera,Office & Imaging,13,90092.58,1171203.54
+2026-04-01,Camera Lens,Office & Imaging,47,115556.42,5431151.74
+2026-04-01,Tripod,Office & Imaging,14,99442.82,1392199.48
+2026-04-01,Camera Bag,Office & Imaging,11,44841.86,493260.46
+2026-04-01,Smart TV 43,Office & Imaging,48,86223.45,4138725.6
+2026-04-01,Smart TV 55,Home Entertainment,40,53756.24,2150249.6
+2026-04-01,Smart TV 65,Home Entertainment,15,69896.02,1048440.3
+2026-04-01,Streaming Stick,Home Entertainment,57,16639.12,948429.84
+2026-04-01,Game Console,Home Entertainment,21,76530.0,1607130.0
+2026-04-01,Gaming Controller,Home Entertainment,33,120166.15,3965482.95
+2026-04-01,VR Headset,Home Entertainment,13,54851.23,713065.99
+2026-04-01,Office Chair,Home Entertainment,36,43639.41,1571018.76
+2026-04-01,Gaming Chair,Home Entertainment,11,95957.62,1055533.82
+2026-04-01,Standing Desk,Furniture & Lighting,15,12218.11,183271.65
+2026-04-01,Study Desk,Furniture & Lighting,39,52201.08,2035842.12
+2026-04-01,Bookshelf,Furniture & Lighting,46,77404.84,3560622.64
+2026-04-01,Desk Lamp,Furniture & Lighting,76,49706.61,3777702.36
+2026-04-01,Table Lamp,Furniture & Lighting,13,121022.99,1573298.87
+2026-04-01,Ceiling Light,Furniture & Lighting,15,81806.17,1227092.55
+2026-04-01,Smart Bulb,Furniture & Lighting,36,29313.98,1055303.28
+2026-04-01,Air Purifier,Home Appliances,43,15444.83,664127.69
+2026-04-01,Air Cooler,Home Appliances,25,103530.37,2588259.25
+2026-04-01,Electric Fan,Home Appliances,65,116066.2,7544303.0
+2026-04-01,Room Heater,Home Appliances,38,84907.36,3226479.68
+2026-04-01,Microwave Oven,Home Appliances,22,91576.54,2014683.88
+2026-04-01,Electric Kettle,Home Appliances,31,38325.18,1188080.58
+2026-04-01,Coffee Maker,Home Appliances,59,47524.0,2803916.0
+2026-04-01,Blender,Home Appliances,19,89831.72,1706802.68
+2026-04-01,Mixer Grinder,Home Appliances,39,4910.16,191496.24
+2026-04-01,Toaster,Home Appliances,18,57805.1,1040491.8
+2026-04-01,Rice Cooker,Home Appliances,72,98204.01,7070688.72
+2026-04-01,Air Fryer,Home Appliances,16,12588.45,201415.2
+2026-04-01,Refrigerator,Home Appliances,12,83190.85,998290.2
+2026-04-01,Washing Machine,Home Appliances,47,90545.14,4255621.58
+2026-04-01,Dishwasher,Home Appliances,37,37508.14,1387801.18
+2026-04-01,Vacuum Cleaner,Home Appliances,56,58291.41,3264318.96
+2026-04-01,Robot Vacuum,Home Appliances,24,67083.14,1609995.36
+2026-04-01,Water Purifier,Home Appliances,9,55726.6,501539.4
+2026-04-01,Iron,Personal Care & Fitness,53,42626.25,2259191.25
+2026-04-01,Hair Dryer,Personal Care & Fitness,13,35252.01,458276.13
+2026-04-01,Hair Straightener,Personal Care & Fitness,16,102105.67,1633690.72
+2026-04-01,Electric Shaver,Personal Care & Fitness,49,95389.8,4674100.2
+2026-04-01,Trimmer,Personal Care & Fitness,38,109763.92,4171028.96
+2026-04-01,Fitness Treadmill,Personal Care & Fitness,43,6563.69,282238.67
+2026-04-01,Exercise Bike,Personal Care & Fitness,37,117108.13,4333000.81
+2026-04-01,Yoga Mat,Personal Care & Fitness,24,97903.82,2349691.68
+2026-04-01,Dumbbell Set,Personal Care & Fitness,20,3739.61,74792.2
+2026-04-01,Bluetooth Tracker,Personal Care & Fitness,61,84739.26,5169094.86
+2026-04-01,Smart Doorbell,Personal Care & Fitness,13,12778.99,166126.87
+2026-04-01,Security Camera,Personal Care & Fitness,13,80559.05,1047267.65
+2026-04-01,Smart Lock,Personal Care & Fitness,21,43481.74,913116.54
+2026-04-01,Power Strip,Smart Home,44,23258.05,1023354.2
+2026-04-01,Surge Protector,Smart Home,57,69244.8,3946953.6
+2026-04-01,Laptop Stand,Smart Home,56,101726.6,5696689.6
+2026-04-01,Phone Stand,Smart Home,22,32391.49,712612.78
+2026-04-01,Desk Organizer,Smart Home,61,81502.01,4971622.61
+2026-05-01,Laptop Pro,Computing,47,25869.25,1215854.75
+2026-05-01,Laptop Air,Computing,44,105051.51,4622266.44
+2026-05-01,Gaming Laptop,Computing,55,122682.0,6747510.0
+2026-05-01,Chromebook,Computing,45,46264.47,2081901.15
+2026-05-01,Desktop PC,Computing,37,59848.24,2214384.88
+2026-05-01,Monitor 24,Computing,10,109012.86,1090128.6
+2026-05-01,Monitor 27,Computing,31,10930.48,338844.88
+2026-05-01,Mechanical Keyboard,Computing,12,52565.35,630784.2
+2026-05-01,Wireless Keyboard,Computing,46,115774.8,5325640.8
+2026-05-01,Gaming Mouse,Computing,75,64816.56,4861242.0
+2026-05-01,Wireless Mouse,Computing,72,120879.47,8703321.84
+2026-05-01,Webcam HD,Computing,45,88935.73,4002107.85
+2026-05-01,USB Microphone,Computing,31,22166.65,687166.15
+2026-05-01,Headphones,Computing,74,126984.29,9396837.46
+2026-05-01,Gaming Headset,Computing,9,70865.43,637788.87
+2026-05-01,Bluetooth Speaker,Computing,41,62799.7,2574787.7
+2026-05-01,Soundbar,Computing,61,22510.9,1373164.9
+2026-05-01,Smartphone Pro,Mobile & Audio,52,57992.39,3015604.28
+2026-05-01,Smartphone Lite,Mobile & Audio,25,110275.91,2756897.75
+2026-05-01,Budget Smartphone,Mobile & Audio,29,13892.21,402874.09
+2026-05-01,Tablet Pro,Mobile & Audio,77,102461.92,7889567.84
+2026-05-01,Tablet Air,Mobile & Audio,13,118607.18,1541893.34
+2026-05-01,Smartwatch,Mobile & Audio,30,20787.37,623621.1
+2026-05-01,Fitness Band,Mobile & Audio,16,97866.95,1565871.2
+2026-05-01,Wireless Earbuds,Mobile & Audio,33,12363.2,407985.6
+2026-05-01,Power Bank,Mobile & Audio,53,46870.76,2484150.28
+2026-05-01,Fast Charger,Accessories,66,105425.95,6958112.7
+2026-05-01,USB-C Cable,Accessories,38,90622.93,3443671.34
+2026-05-01,HDMI Cable,Accessories,62,50188.1,3111662.2
+2026-05-01,External SSD,Accessories,25,106198.67,2654966.75
+2026-05-01,External HDD,Accessories,67,21627.89,1449068.63
+2026-05-01,USB Flash Drive,Accessories,65,71804.64,4667301.6
+2026-05-01,Memory Card,Accessories,32,71367.38,2283756.16
+2026-05-01,WiFi Router,Accessories,28,84085.36,2354390.08
+2026-05-01,Mesh Router,Accessories,59,26215.29,1546702.11
+2026-05-01,Network Switch,Accessories,31,122677.3,3802996.3
+2026-05-01,Printer,Office & Imaging,26,51490.18,1338744.68
+2026-05-01,Ink Cartridge,Office & Imaging,59,83829.48,4945939.32
+2026-05-01,Laser Printer,Office & Imaging,30,33108.77,993263.1
+2026-05-01,Scanner,Office & Imaging,55,108595.79,5972768.45
+2026-05-01,Projector,Office & Imaging,35,96598.99,3380964.65
+2026-05-01,Projector Screen,Office & Imaging,40,40248.25,1609930.0
+2026-05-01,Graphics Tablet,Office & Imaging,60,23562.13,1413727.8
+2026-05-01,Digital Camera,Office & Imaging,48,119258.93,5724428.64
+2026-05-01,Action Camera,Office & Imaging,14,52089.59,729254.26
+2026-05-01,Camera Lens,Office & Imaging,22,73283.68,1612240.96
+2026-05-01,Tripod,Office & Imaging,65,22605.25,1469341.25
+2026-05-01,Camera Bag,Office & Imaging,76,114800.65,8724849.4
+2026-05-01,Smart TV 43,Office & Imaging,33,112922.06,3726427.98
+2026-05-01,Smart TV 55,Home Entertainment,38,56460.95,2145516.1
+2026-05-01,Smart TV 65,Home Entertainment,28,55511.31,1554316.68
+2026-05-01,Streaming Stick,Home Entertainment,64,45798.92,2931130.88
+2026-05-01,Game Console,Home Entertainment,13,47766.65,620966.45
+2026-05-01,Gaming Controller,Home Entertainment,54,114854.83,6202160.82
+2026-05-01,VR Headset,Home Entertainment,40,97766.92,3910676.8
+2026-05-01,Office Chair,Home Entertainment,23,11420.43,262669.89
+2026-05-01,Gaming Chair,Home Entertainment,46,78289.71,3601326.66
+2026-05-01,Standing Desk,Furniture & Lighting,21,16396.39,344324.19
+2026-05-01,Study Desk,Furniture & Lighting,52,7300.13,379606.76
+2026-05-01,Bookshelf,Furniture & Lighting,68,62157.08,4226681.44
+2026-05-01,Desk Lamp,Furniture & Lighting,48,83136.68,3990560.64
+2026-05-01,Table Lamp,Furniture & Lighting,25,34562.86,864071.5
+2026-05-01,Ceiling Light,Furniture & Lighting,42,84734.49,3558848.58
+2026-05-01,Smart Bulb,Furniture & Lighting,46,93160.96,4285404.16
+2026-05-01,Air Purifier,Home Appliances,42,10416.56,437495.52
+2026-05-01,Air Cooler,Home Appliances,35,70920.53,2482218.55
+2026-05-01,Electric Fan,Home Appliances,67,6884.26,461245.42
+2026-05-01,Room Heater,Home Appliances,50,100823.28,5041164.0
+2026-05-01,Microwave Oven,Home Appliances,42,34477.09,1448037.78
+2026-05-01,Electric Kettle,Home Appliances,25,82012.12,2050303.0
+2026-05-01,Coffee Maker,Home Appliances,62,49454.49,3066178.38
+2026-05-01,Blender,Home Appliances,42,116958.31,4912249.02
+2026-05-01,Mixer Grinder,Home Appliances,52,67200.19,3494409.88
+2026-05-01,Toaster,Home Appliances,31,100954.18,3129579.58
+2026-05-01,Rice Cooker,Home Appliances,22,27837.99,612435.78
+2026-05-01,Air Fryer,Home Appliances,38,45369.64,1724046.32
+2026-05-01,Refrigerator,Home Appliances,20,113337.8,2266756.0
+2026-05-01,Washing Machine,Home Appliances,33,88283.19,2913345.27
+2026-05-01,Dishwasher,Home Appliances,27,7573.31,204479.37
+2026-05-01,Vacuum Cleaner,Home Appliances,62,110013.55,6820840.1
+2026-05-01,Robot Vacuum,Home Appliances,30,62742.54,1882276.2
+2026-05-01,Water Purifier,Home Appliances,37,26544.54,982147.98
+2026-05-01,Iron,Personal Care & Fitness,51,110688.89,5645133.39
+2026-05-01,Hair Dryer,Personal Care & Fitness,52,57836.08,3007476.16
+2026-05-01,Hair Straightener,Personal Care & Fitness,24,25741.32,617791.68
+2026-05-01,Electric Shaver,Personal Care & Fitness,26,46392.76,1206211.76
+2026-05-01,Trimmer,Personal Care & Fitness,51,99187.71,5058573.21
+2026-05-01,Fitness Treadmill,Personal Care & Fitness,70,60745.09,4252156.3
+2026-05-01,Exercise Bike,Personal Care & Fitness,26,87891.09,2285168.34
+2026-05-01,Yoga Mat,Personal Care & Fitness,12,112576.44,1350917.28
+2026-05-01,Dumbbell Set,Personal Care & Fitness,63,56300.88,3546955.44
+2026-05-01,Bluetooth Tracker,Personal Care & Fitness,18,23448.86,422079.48
+2026-05-01,Smart Doorbell,Personal Care & Fitness,8,95675.55,765404.4
+2026-05-01,Security Camera,Personal Care & Fitness,29,33848.87,981617.23
+2026-05-01,Smart Lock,Personal Care & Fitness,17,76798.0,1305566.0
+2026-05-01,Power Strip,Smart Home,48,51514.62,2472701.76
+2026-05-01,Surge Protector,Smart Home,31,19822.66,614502.46
+2026-05-01,Laptop Stand,Smart Home,12,38633.61,463603.32
+2026-05-01,Phone Stand,Smart Home,35,26442.81,925498.35
+2026-05-01,Desk Organizer,Smart Home,25,16814.7,420367.5
+2026-06-01,Laptop Pro,Computing,26,31808.51,827021.26
+2026-06-01,Laptop Air,Computing,17,67790.15,1152432.55
+2026-06-01,Gaming Laptop,Computing,50,62328.85,3116442.5
+2026-06-01,Chromebook,Computing,73,13361.71,975404.83
+2026-06-01,Desktop PC,Computing,44,45894.43,2019354.92
+2026-06-01,Monitor 24,Computing,28,75224.55,2106287.4
+2026-06-01,Monitor 27,Computing,52,101458.09,5275820.68
+2026-06-01,Mechanical Keyboard,Computing,18,110293.94,1985290.92
+2026-06-01,Wireless Keyboard,Computing,24,29432.92,706390.08
+2026-06-01,Gaming Mouse,Computing,41,4466.03,183107.23
+2026-06-01,Wireless Mouse,Computing,16,116615.47,1865847.52
+2026-06-01,Webcam HD,Computing,36,12462.17,448638.12
+2026-06-01,USB Microphone,Computing,35,100809.89,3528346.15
+2026-06-01,Headphones,Computing,17,116121.47,1974064.99
+2026-06-01,Gaming Headset,Computing,37,87589.56,3240813.72
+2026-06-01,Bluetooth Speaker,Computing,64,47547.23,3043022.72
+2026-06-01,Soundbar,Computing,63,90507.58,5701977.54
+2026-06-01,Smartphone Pro,Mobile & Audio,52,61110.35,3177738.2
+2026-06-01,Smartphone Lite,Mobile & Audio,23,18164.31,417779.13
+2026-06-01,Budget Smartphone,Mobile & Audio,20,47189.18,943783.6
+2026-06-01,Tablet Pro,Mobile & Audio,52,75150.92,3907847.84
+2026-06-01,Tablet Air,Mobile & Audio,38,28455.78,1081319.64
+2026-06-01,Smartwatch,Mobile & Audio,35,86668.82,3033408.7
+2026-06-01,Fitness Band,Mobile & Audio,67,88008.09,5896542.03
+2026-06-01,Wireless Earbuds,Mobile & Audio,58,24968.1,1448149.8
+2026-06-01,Power Bank,Mobile & Audio,36,49025.12,1764904.32
+2026-06-01,Fast Charger,Accessories,11,117110.05,1288210.55
+2026-06-01,USB-C Cable,Accessories,43,108811.68,4678902.24
+2026-06-01,HDMI Cable,Accessories,39,80053.79,3122097.81
+2026-06-01,External SSD,Accessories,26,125773.56,3270112.56
+2026-06-01,External HDD,Accessories,62,42869.08,2657882.96
+2026-06-01,USB Flash Drive,Accessories,12,56582.88,678994.56
+2026-06-01,Memory Card,Accessories,36,22766.47,819592.92
+2026-06-01,WiFi Router,Accessories,30,48588.9,1457667.0
+2026-06-01,Mesh Router,Accessories,58,46068.01,2671944.58
+2026-06-01,Network Switch,Accessories,30,54906.88,1647206.4
+2026-06-01,Printer,Office & Imaging,31,15437.16,478551.96
+2026-06-01,Ink Cartridge,Office & Imaging,11,62332.82,685661.02
+2026-06-01,Laser Printer,Office & Imaging,30,55744.99,1672349.7
+2026-06-01,Scanner,Office & Imaging,55,124801.87,6864102.85
+2026-06-01,Projector,Office & Imaging,20,82569.4,1651388.0
+2026-06-01,Projector Screen,Office & Imaging,35,72698.82,2544458.7
+2026-06-01,Graphics Tablet,Office & Imaging,14,43810.43,613346.02
+2026-06-01,Digital Camera,Office & Imaging,20,71024.49,1420489.8
+2026-06-01,Action Camera,Office & Imaging,25,48402.07,1210051.75
+2026-06-01,Camera Lens,Office & Imaging,49,126721.4,6209348.6
+2026-06-01,Tripod,Office & Imaging,13,72967.26,948574.38
+2026-06-01,Camera Bag,Office & Imaging,32,121686.76,3893976.32
+2026-06-01,Smart TV 43,Office & Imaging,10,50148.57,501485.7
+2026-06-01,Smart TV 55,Home Entertainment,21,27686.26,581411.46
+2026-06-01,Smart TV 65,Home Entertainment,38,70824.74,2691340.12
+2026-06-01,Streaming Stick,Home Entertainment,12,88760.63,1065127.56
+2026-06-01,Game Console,Home Entertainment,64,14206.8,909235.2
+2026-06-01,Gaming Controller,Home Entertainment,48,80969.15,3886519.2
+2026-06-01,VR Headset,Home Entertainment,33,84805.95,2798596.35
+2026-06-01,Office Chair,Home Entertainment,30,6108.14,183244.2
+2026-06-01,Gaming Chair,Home Entertainment,49,72951.15,3574606.35
+2026-06-01,Standing Desk,Furniture & Lighting,43,20069.35,862982.05
+2026-06-01,Study Desk,Furniture & Lighting,58,57498.69,3334924.02
+2026-06-01,Bookshelf,Furniture & Lighting,59,82568.93,4871566.87
+2026-06-01,Desk Lamp,Furniture & Lighting,25,70085.5,1752137.5
+2026-06-01,Table Lamp,Furniture & Lighting,43,3136.83,134883.69
+2026-06-01,Ceiling Light,Furniture & Lighting,62,59206.01,3670772.62
+2026-06-01,Smart Bulb,Furniture & Lighting,8,123924.57,991396.56
+2026-06-01,Air Purifier,Home Appliances,64,39075.37,2500823.68
+2026-06-01,Air Cooler,Home Appliances,45,81855.94,3683517.3
+2026-06-01,Electric Fan,Home Appliances,49,66182.88,3242961.12
+2026-06-01,Room Heater,Home Appliances,18,111342.91,2004172.38
+2026-06-01,Microwave Oven,Home Appliances,69,33435.68,2307061.92
+2026-06-01,Electric Kettle,Home Appliances,26,26487.8,688682.8
+2026-06-01,Coffee Maker,Home Appliances,32,59144.71,1892630.72
+2026-06-01,Blender,Home Appliances,67,88559.18,5933465.06
+2026-06-01,Mixer Grinder,Home Appliances,15,98994.64,1484919.6
+2026-06-01,Toaster,Home Appliances,48,77985.63,3743310.24
+2026-06-01,Rice Cooker,Home Appliances,18,52626.84,947283.12
+2026-06-01,Air Fryer,Home Appliances,30,74259.57,2227787.1
+2026-06-01,Refrigerator,Home Appliances,51,123580.42,6302601.42
+2026-06-01,Washing Machine,Home Appliances,22,37958.29,835082.38
+2026-06-01,Dishwasher,Home Appliances,24,39867.36,956816.64
+2026-06-01,Vacuum Cleaner,Home Appliances,46,43105.62,1982858.52
+2026-06-01,Robot Vacuum,Home Appliances,35,98952.38,3463333.3
+2026-06-01,Water Purifier,Home Appliances,22,113367.46,2494084.12
+2026-06-01,Iron,Personal Care & Fitness,72,95368.75,6866550.0
+2026-06-01,Hair Dryer,Personal Care & Fitness,60,113564.95,6813897.0
+2026-06-01,Hair Straightener,Personal Care & Fitness,71,39964.38,2837470.98
+2026-06-01,Electric Shaver,Personal Care & Fitness,44,50554.5,2224398.0
+2026-06-01,Trimmer,Personal Care & Fitness,58,66203.43,3839798.94
+2026-06-01,Fitness Treadmill,Personal Care & Fitness,13,80213.58,1042776.54
+2026-06-01,Exercise Bike,Personal Care & Fitness,19,104666.99,1988672.81
+2026-06-01,Yoga Mat,Personal Care & Fitness,42,127187.33,5341867.86
+2026-06-01,Dumbbell Set,Personal Care & Fitness,50,14713.21,735660.5
+2026-06-01,Bluetooth Tracker,Personal Care & Fitness,8,97544.71,780357.68
+2026-06-01,Smart Doorbell,Personal Care & Fitness,72,22694.69,1634017.68
+2026-06-01,Security Camera,Personal Care & Fitness,20,66990.07,1339801.4
+2026-06-01,Smart Lock,Personal Care & Fitness,41,40336.37,1653791.17
+2026-06-01,Power Strip,Smart Home,39,104778.36,4086356.04
+2026-06-01,Surge Protector,Smart Home,55,105355.89,5794573.95
+2026-06-01,Laptop Stand,Smart Home,53,25083.88,1329445.64
+2026-06-01,Phone Stand,Smart Home,34,6118.12,208016.08
+2026-06-01,Desk Organizer,Smart Home,74,27622.1,2044035.4
+2026-07-01,Laptop Pro,Computing,6,42960.16,257760.96
+2026-07-01,Laptop Air,Computing,58,82971.91,4812370.78
+2026-07-01,Gaming Laptop,Computing,37,67535.03,2498796.11
+2026-07-01,Chromebook,Computing,54,130790.91,7062709.14
+2026-07-01,Desktop PC,Computing,12,38292.27,459507.24
+2026-07-01,Monitor 24,Computing,22,103518.87,2277415.14
+2026-07-01,Monitor 27,Computing,47,2900.8,136337.6
+2026-07-01,Mechanical Keyboard,Computing,17,97949.98,1665149.66
+2026-07-01,Wireless Keyboard,Computing,51,93878.11,4787783.61
+2026-07-01,Gaming Mouse,Computing,38,45437.24,1726615.12
+2026-07-01,Wireless Mouse,Computing,54,20633.23,1114194.42
+2026-07-01,Webcam HD,Computing,34,37238.03,1266093.02
+2026-07-01,USB Microphone,Computing,48,46519.93,2232956.64
+2026-07-01,Headphones,Computing,42,38198.39,1604332.38
+2026-07-01,Gaming Headset,Computing,21,91917.67,1930271.07
+2026-07-01,Bluetooth Speaker,Computing,63,97549.96,6145647.48
+2026-07-01,Soundbar,Computing,13,107601.61,1398820.93
+2026-07-01,Smartphone Pro,Mobile & Audio,17,41960.79,713333.43
+2026-07-01,Smartphone Lite,Mobile & Audio,34,19644.08,667898.72
+2026-07-01,Budget Smartphone,Mobile & Audio,46,85297.51,3923685.46
+2026-07-01,Tablet Pro,Mobile & Audio,54,68648.27,3707006.58
+2026-07-01,Tablet Air,Mobile & Audio,48,32327.54,1551721.92
+2026-07-01,Smartwatch,Mobile & Audio,35,126866.8,4440338.0
+2026-07-01,Fitness Band,Mobile & Audio,59,98864.89,5833028.51
+2026-07-01,Wireless Earbuds,Mobile & Audio,57,9824.22,559980.54
+2026-07-01,Power Bank,Mobile & Audio,15,81805.19,1227077.85
+2026-07-01,Fast Charger,Accessories,40,73815.97,2952638.8
+2026-07-01,USB-C Cable,Accessories,57,82948.89,4728086.73
+2026-07-01,HDMI Cable,Accessories,14,110534.63,1547484.82
+2026-07-01,External SSD,Accessories,37,65572.47,2426181.39
+2026-07-01,External HDD,Accessories,7,112716.5,789015.5
+2026-07-01,USB Flash Drive,Accessories,18,111077.68,1999398.24
+2026-07-01,Memory Card,Accessories,39,7194.94,280602.66
+2026-07-01,WiFi Router,Accessories,12,9689.44,116273.28
+2026-07-01,Mesh Router,Accessories,27,64734.26,1747825.02
+2026-07-01,Network Switch,Accessories,65,20385.05,1325028.25
+2026-07-01,Printer,Office & Imaging,55,59457.72,3270174.6
+2026-07-01,Ink Cartridge,Office & Imaging,27,127699.61,3447889.47
+2026-07-01,Laser Printer,Office & Imaging,56,100828.97,5646422.32
+2026-07-01,Scanner,Office & Imaging,11,95748.03,1053228.33
+2026-07-01,Projector,Office & Imaging,15,75874.96,1138124.4
+2026-07-01,Projector Screen,Office & Imaging,42,33140.76,1391911.92
+2026-07-01,Graphics Tablet,Office & Imaging,48,42767.15,2052823.2
+2026-07-01,Digital Camera,Office & Imaging,17,75043.86,1275745.62
+2026-07-01,Action Camera,Office & Imaging,19,48200.72,915813.68
+2026-07-01,Camera Lens,Office & Imaging,9,105307.02,947763.18
+2026-07-01,Tripod,Office & Imaging,65,60507.88,3933012.2
+2026-07-01,Camera Bag,Office & Imaging,9,2997.23,26975.07
+2026-07-01,Smart TV 43,Office & Imaging,47,5564.93,261551.71
+2026-07-01,Smart TV 55,Home Entertainment,8,7553.55,60428.4
+2026-07-01,Smart TV 65,Home Entertainment,54,33991.4,1835535.6
+2026-07-01,Streaming Stick,Home Entertainment,21,8547.33,179493.93
+2026-07-01,Game Console,Home Entertainment,39,104594.33,4079178.87
+2026-07-01,Gaming Controller,Home Entertainment,19,98170.06,1865231.14
+2026-07-01,VR Headset,Home Entertainment,33,21901.04,722734.32
+2026-07-01,Office Chair,Home Entertainment,42,42387.79,1780287.18
+2026-07-01,Gaming Chair,Home Entertainment,17,127270.71,2163602.07
+2026-07-01,Standing Desk,Furniture & Lighting,11,61339.03,674729.33
+2026-07-01,Study Desk,Furniture & Lighting,51,92816.62,4733647.62
+2026-07-01,Bookshelf,Furniture & Lighting,14,98277.62,1375886.68
+2026-07-01,Desk Lamp,Furniture & Lighting,30,27338.74,820162.2
+2026-07-01,Table Lamp,Furniture & Lighting,41,32067.16,1314753.56
+2026-07-01,Ceiling Light,Furniture & Lighting,36,68395.86,2462250.96
+2026-07-01,Smart Bulb,Furniture & Lighting,13,59831.99,777815.87
+2026-07-01,Air Purifier,Home Appliances,37,35874.93,1327372.41
+2026-07-01,Air Cooler,Home Appliances,11,66102.38,727126.18
+2026-07-01,Electric Fan,Home Appliances,21,114673.71,2408147.91
+2026-07-01,Room Heater,Home Appliances,48,86842.96,4168462.08
+2026-07-01,Microwave Oven,Home Appliances,49,116739.9,5720255.1
+2026-07-01,Electric Kettle,Home Appliances,62,31383.07,1945750.34
+2026-07-01,Coffee Maker,Home Appliances,6,45246.87,271481.22
+2026-07-01,Blender,Home Appliances,14,28702.98,401841.72
+2026-07-01,Mixer Grinder,Home Appliances,21,106957.24,2246102.04
+2026-07-01,Toaster,Home Appliances,53,97547.9,5170038.7
+2026-07-01,Rice Cooker,Home Appliances,27,47240.65,1275497.55
+2026-07-01,Air Fryer,Home Appliances,20,91179.01,1823580.2
+2026-07-01,Refrigerator,Home Appliances,13,125220.77,1627870.01
+2026-07-01,Washing Machine,Home Appliances,50,102387.4,5119370.0
+2026-07-01,Dishwasher,Home Appliances,25,29161.68,729042.0
+2026-07-01,Vacuum Cleaner,Home Appliances,12,119750.12,1437001.44
+2026-07-01,Robot Vacuum,Home Appliances,42,81691.23,3431031.66
+2026-07-01,Water Purifier,Home Appliances,23,41217.43,948000.89
+2026-07-01,Iron,Personal Care & Fitness,34,83408.91,2835902.94
+2026-07-01,Hair Dryer,Personal Care & Fitness,54,96032.33,5185745.82
+2026-07-01,Hair Straightener,Personal Care & Fitness,33,104030.47,3433005.51
+2026-07-01,Electric Shaver,Personal Care & Fitness,14,106679.4,1493511.6
+2026-07-01,Trimmer,Personal Care & Fitness,64,77792.53,4978721.92
+2026-07-01,Fitness Treadmill,Personal Care & Fitness,31,94786.92,2938394.52
+2026-07-01,Exercise Bike,Personal Care & Fitness,55,115879.11,6373351.05
+2026-07-01,Yoga Mat,Personal Care & Fitness,15,104070.51,1561057.65
+2026-07-01,Dumbbell Set,Personal Care & Fitness,12,32258.47,387101.64
+2026-07-01,Bluetooth Tracker,Personal Care & Fitness,10,71852.92,718529.2
+2026-07-01,Smart Doorbell,Personal Care & Fitness,57,98250.42,5600273.94
+2026-07-01,Security Camera,Personal Care & Fitness,37,66777.99,2470785.63
+2026-07-01,Smart Lock,Personal Care & Fitness,44,2427.13,106793.72
+2026-07-01,Power Strip,Smart Home,55,39586.49,2177256.95
+2026-07-01,Surge Protector,Smart Home,52,63105.84,3281503.68
+2026-07-01,Laptop Stand,Smart Home,18,14460.26,260284.68
+2026-07-01,Phone Stand,Smart Home,24,73482.85,1763588.4
+2026-07-01,Desk Organizer,Smart Home,59,54782.32,3232156.88
+2026-08-01,Laptop Pro,Computing,51,79386.48,4048710.48
+2026-08-01,Laptop Air,Computing,14,101489.04,1420846.56
+2026-08-01,Gaming Laptop,Computing,9,124983.73,1124853.57
+2026-08-01,Chromebook,Computing,35,54278.19,1899736.65
+2026-08-01,Desktop PC,Computing,14,2259.73,31636.22
+2026-08-01,Monitor 24,Computing,31,63596.9,1971503.9
+2026-08-01,Monitor 27,Computing,70,128798.47,9015892.9
+2026-08-01,Mechanical Keyboard,Computing,77,6754.04,520061.08
+2026-08-01,Wireless Keyboard,Computing,23,128203.51,2948680.73
+2026-08-01,Gaming Mouse,Computing,30,11670.78,350123.4
+2026-08-01,Wireless Mouse,Computing,23,82432.22,1895941.06
+2026-08-01,Webcam HD,Computing,23,43559.79,1001875.17
+2026-08-01,USB Microphone,Computing,62,111443.43,6909492.66
+2026-08-01,Headphones,Computing,43,11606.96,499099.28
+2026-08-01,Gaming Headset,Computing,61,123884.77,7556970.97
+2026-08-01,Bluetooth Speaker,Computing,52,47614.45,2475951.4
+2026-08-01,Soundbar,Computing,46,101269.93,4658416.78
+2026-08-01,Smartphone Pro,Mobile & Audio,34,48006.72,1632228.48
+2026-08-01,Smartphone Lite,Mobile & Audio,63,11524.61,726050.43
+2026-08-01,Budget Smartphone,Mobile & Audio,58,84912.46,4924922.68
+2026-08-01,Tablet Pro,Mobile & Audio,38,89260.33,3391892.54
+2026-08-01,Tablet Air,Mobile & Audio,33,51850.82,1711077.06
+2026-08-01,Smartwatch,Mobile & Audio,30,98563.71,2956911.3
+2026-08-01,Fitness Band,Mobile & Audio,26,87288.49,2269500.74
+2026-08-01,Wireless Earbuds,Mobile & Audio,36,12281.36,442128.96
+2026-08-01,Power Bank,Mobile & Audio,32,88180.89,2821788.48
+2026-08-01,Fast Charger,Accessories,69,15423.66,1064232.54
+2026-08-01,USB-C Cable,Accessories,13,53489.31,695361.03
+2026-08-01,HDMI Cable,Accessories,47,27396.29,1287625.63
+2026-08-01,External SSD,Accessories,13,56771.65,738031.45
+2026-08-01,External HDD,Accessories,59,14267.61,841788.99
+2026-08-01,USB Flash Drive,Accessories,35,53154.72,1860415.2
+2026-08-01,Memory Card,Accessories,52,13223.3,687611.6
+2026-08-01,WiFi Router,Accessories,20,35716.34,714326.8
+2026-08-01,Mesh Router,Accessories,27,24157.09,652241.43
+2026-08-01,Network Switch,Accessories,35,20756.82,726488.7
+2026-08-01,Printer,Office & Imaging,12,43530.41,522364.92
+2026-08-01,Ink Cartridge,Office & Imaging,43,36787.31,1581854.33
+2026-08-01,Laser Printer,Office & Imaging,16,28625.68,458010.88
+2026-08-01,Scanner,Office & Imaging,48,56344.31,2704526.88
+2026-08-01,Projector,Office & Imaging,30,121731.39,3651941.7
+2026-08-01,Projector Screen,Office & Imaging,77,122361.76,9421855.52
+2026-08-01,Graphics Tablet,Office & Imaging,77,42937.02,3306150.54
+2026-08-01,Digital Camera,Office & Imaging,72,67907.03,4889306.16
+2026-08-01,Action Camera,Office & Imaging,58,45426.62,2634743.96
+2026-08-01,Camera Lens,Office & Imaging,29,85214.06,2471207.74
+2026-08-01,Tripod,Office & Imaging,29,120489.46,3494194.34
+2026-08-01,Camera Bag,Office & Imaging,41,78886.91,3234363.31
+2026-08-01,Smart TV 43,Office & Imaging,78,110820.11,8643968.58
+2026-08-01,Smart TV 55,Home Entertainment,59,98986.1,5840179.9
+2026-08-01,Smart TV 65,Home Entertainment,72,95482.63,6874749.36
+2026-08-01,Streaming Stick,Home Entertainment,17,60177.9,1023024.3
+2026-08-01,Game Console,Home Entertainment,19,34523.13,655939.47
+2026-08-01,Gaming Controller,Home Entertainment,44,111998.52,4927934.88
+2026-08-01,VR Headset,Home Entertainment,45,69729.57,3137830.65
+2026-08-01,Office Chair,Home Entertainment,39,127138.14,4958387.46
+2026-08-01,Gaming Chair,Home Entertainment,64,53131.98,3400446.72
+2026-08-01,Standing Desk,Furniture & Lighting,16,95510.58,1528169.28
+2026-08-01,Study Desk,Furniture & Lighting,20,96109.25,1922185.0
+2026-08-01,Bookshelf,Furniture & Lighting,55,7227.88,397533.4
+2026-08-01,Desk Lamp,Furniture & Lighting,35,60437.6,2115316.0
+2026-08-01,Table Lamp,Furniture & Lighting,14,59859.23,838029.22
+2026-08-01,Ceiling Light,Furniture & Lighting,47,75417.47,3544621.09
+2026-08-01,Smart Bulb,Furniture & Lighting,32,80632.3,2580233.6
+2026-08-01,Air Purifier,Home Appliances,56,112883.44,6321472.64
+2026-08-01,Air Cooler,Home Appliances,36,52446.0,1888056.0
+2026-08-01,Electric Fan,Home Appliances,12,62605.56,751266.72
+2026-08-01,Room Heater,Home Appliances,27,101315.12,2735508.24
+2026-08-01,Microwave Oven,Home Appliances,39,109471.02,4269369.78
+2026-08-01,Electric Kettle,Home Appliances,55,14696.3,808296.5
+2026-08-01,Coffee Maker,Home Appliances,67,10242.93,686276.31
+2026-08-01,Blender,Home Appliances,46,4226.86,194435.56
+2026-08-01,Mixer Grinder,Home Appliances,81,111185.7,9006041.7
+2026-08-01,Toaster,Home Appliances,18,72080.63,1297451.34
+2026-08-01,Rice Cooker,Home Appliances,25,64373.67,1609341.75
+2026-08-01,Air Fryer,Home Appliances,54,87874.15,4745204.1
+2026-08-01,Refrigerator,Home Appliances,56,54653.09,3060573.04
+2026-08-01,Washing Machine,Home Appliances,29,65530.25,1900377.25
+2026-08-01,Dishwasher,Home Appliances,64,30591.95,1957884.8
+2026-08-01,Vacuum Cleaner,Home Appliances,16,109504.34,1752069.44
+2026-08-01,Robot Vacuum,Home Appliances,27,75059.13,2026596.51
+2026-08-01,Water Purifier,Home Appliances,67,16720.24,1120256.08
+2026-08-01,Iron,Personal Care & Fitness,35,90311.86,3160915.1
+2026-08-01,Hair Dryer,Personal Care & Fitness,35,81392.3,2848730.5
+2026-08-01,Hair Straightener,Personal Care & Fitness,58,86058.48,4991391.84
+2026-08-01,Electric Shaver,Personal Care & Fitness,42,45016.33,1890685.86
+2026-08-01,Trimmer,Personal Care & Fitness,23,19602.09,450848.07
+2026-08-01,Fitness Treadmill,Personal Care & Fitness,18,26631.5,479367.0
+2026-08-01,Exercise Bike,Personal Care & Fitness,45,61048.79,2747195.55
+2026-08-01,Yoga Mat,Personal Care & Fitness,47,27312.17,1283671.99
+2026-08-01,Dumbbell Set,Personal Care & Fitness,20,96706.22,1934124.4
+2026-08-01,Bluetooth Tracker,Personal Care & Fitness,19,69222.86,1315234.34
+2026-08-01,Smart Doorbell,Personal Care & Fitness,65,65906.58,4283927.7
+2026-08-01,Security Camera,Personal Care & Fitness,23,2232.58,51349.34
+2026-08-01,Smart Lock,Personal Care & Fitness,40,80960.1,3238404.0
+2026-08-01,Power Strip,Smart Home,64,70382.42,4504474.88
+2026-08-01,Surge Protector,Smart Home,10,23714.51,237145.1
+2026-08-01,Laptop Stand,Smart Home,24,31655.71,759737.04
+2026-08-01,Phone Stand,Smart Home,40,40670.65,1626826.0
+2026-08-01,Desk Organizer,Smart Home,46,113838.81,5236585.26
+2026-09-01,Laptop Pro,Computing,64,79940.37,5116183.68
+2026-09-01,Laptop Air,Computing,54,54020.13,2917087.02
+2026-09-01,Gaming Laptop,Computing,26,103873.11,2700700.86
+2026-09-01,Chromebook,Computing,59,16048.08,946836.72
+2026-09-01,Desktop PC,Computing,11,45594.14,501535.54
+2026-09-01,Monitor 24,Computing,14,53157.35,744202.9
+2026-09-01,Monitor 27,Computing,23,18339.96,421819.08
+2026-09-01,Mechanical Keyboard,Computing,37,108256.5,4005490.5
+2026-09-01,Wireless Keyboard,Computing,20,90153.95,1803079.0
+2026-09-01,Gaming Mouse,Computing,25,110388.3,2759707.5
+2026-09-01,Wireless Mouse,Computing,28,81720.03,2288160.84
+2026-09-01,Webcam HD,Computing,55,24671.96,1356957.8
+2026-09-01,USB Microphone,Computing,69,81337.73,5612303.37
+2026-09-01,Headphones,Computing,13,133219.27,1731850.51
+2026-09-01,Gaming Headset,Computing,64,112425.59,7195237.76
+2026-09-01,Bluetooth Speaker,Computing,19,42500.15,807502.85
+2026-09-01,Soundbar,Computing,56,19464.74,1090025.44
+2026-09-01,Smartphone Pro,Mobile & Audio,55,37614.89,2068818.95
+2026-09-01,Smartphone Lite,Mobile & Audio,29,21557.96,625180.84
+2026-09-01,Budget Smartphone,Mobile & Audio,58,54683.5,3171643.0
+2026-09-01,Tablet Pro,Mobile & Audio,48,106776.94,5125293.12
+2026-09-01,Tablet Air,Mobile & Audio,34,105851.21,3598941.14
+2026-09-01,Smartwatch,Mobile & Audio,9,69902.46,629122.14
+2026-09-01,Fitness Band,Mobile & Audio,69,126146.21,8704088.49
+2026-09-01,Wireless Earbuds,Mobile & Audio,37,94064.65,3480392.05
+2026-09-01,Power Bank,Mobile & Audio,26,116034.22,3016889.72
+2026-09-01,Fast Charger,Accessories,26,116039.39,3017024.14
+2026-09-01,USB-C Cable,Accessories,43,41028.83,1764239.69
+2026-09-01,HDMI Cable,Accessories,36,123582.81,4448981.16
+2026-09-01,External SSD,Accessories,16,105323.44,1685175.04
+2026-09-01,External HDD,Accessories,18,120979.01,2177622.18
+2026-09-01,USB Flash Drive,Accessories,10,23506.17,235061.7
+2026-09-01,Memory Card,Accessories,65,60527.63,3934295.95
+2026-09-01,WiFi Router,Accessories,22,130161.99,2863563.78
+2026-09-01,Mesh Router,Accessories,52,124129.27,6454722.04
+2026-09-01,Network Switch,Accessories,76,12584.86,956449.36
+2026-09-01,Printer,Office & Imaging,32,8251.33,264042.56
+2026-09-01,Ink Cartridge,Office & Imaging,48,106584.36,5116049.28
+2026-09-01,Laser Printer,Office & Imaging,37,13807.73,510886.01
+2026-09-01,Scanner,Office & Imaging,56,83892.37,4697972.72
+2026-09-01,Projector,Office & Imaging,59,2085.16,123024.44
+2026-09-01,Projector Screen,Office & Imaging,17,123863.9,2105686.3
+2026-09-01,Graphics Tablet,Office & Imaging,66,33456.51,2208129.66
+2026-09-01,Digital Camera,Office & Imaging,67,15437.73,1034327.91
+2026-09-01,Action Camera,Office & Imaging,69,57732.8,3983563.2
+2026-09-01,Camera Lens,Office & Imaging,16,98402.8,1574444.8
+2026-09-01,Tripod,Office & Imaging,49,77692.14,3806914.86
+2026-09-01,Camera Bag,Office & Imaging,57,52762.98,3007489.86
+2026-09-01,Smart TV 43,Office & Imaging,44,61002.1,2684092.4
+2026-09-01,Smart TV 55,Home Entertainment,19,13957.0,265183.0
+2026-09-01,Smart TV 65,Home Entertainment,38,88038.58,3345466.04
+2026-09-01,Streaming Stick,Home Entertainment,24,47691.99,1144607.76
+2026-09-01,Game Console,Home Entertainment,53,12668.34,671422.02
+2026-09-01,Gaming Controller,Home Entertainment,80,86405.74,6912459.2
+2026-09-01,VR Headset,Home Entertainment,67,127789.27,8561881.09
+2026-09-01,Office Chair,Home Entertainment,24,76409.22,1833821.28
+2026-09-01,Gaming Chair,Home Entertainment,72,44184.19,3181261.68
+2026-09-01,Standing Desk,Furniture & Lighting,15,35367.26,530508.9
+2026-09-01,Study Desk,Furniture & Lighting,51,93829.1,4785284.1
+2026-09-01,Bookshelf,Furniture & Lighting,70,2758.21,193074.7
+2026-09-01,Desk Lamp,Furniture & Lighting,48,58883.26,2826396.48
+2026-09-01,Table Lamp,Furniture & Lighting,62,81242.86,5037057.32
+2026-09-01,Ceiling Light,Furniture & Lighting,43,106735.35,4589620.05
+2026-09-01,Smart Bulb,Furniture & Lighting,65,37481.99,2436329.35
+2026-09-01,Air Purifier,Home Appliances,30,113401.93,3402057.9
+2026-09-01,Air Cooler,Home Appliances,41,75250.97,3085289.77
+2026-09-01,Electric Fan,Home Appliances,48,12958.98,622031.04
+2026-09-01,Room Heater,Home Appliances,14,39027.58,546386.12
+2026-09-01,Microwave Oven,Home Appliances,19,31737.72,603016.68
+2026-09-01,Electric Kettle,Home Appliances,69,57753.8,3985012.2
+2026-09-01,Coffee Maker,Home Appliances,32,100620.92,3219869.44
+2026-09-01,Blender,Home Appliances,22,111374.14,2450231.08
+2026-09-01,Mixer Grinder,Home Appliances,16,13926.56,222824.96
+2026-09-01,Toaster,Home Appliances,60,84356.24,5061374.4
+2026-09-01,Rice Cooker,Home Appliances,9,103857.21,934714.89
+2026-09-01,Air Fryer,Home Appliances,49,96582.17,4732526.33
+2026-09-01,Refrigerator,Home Appliances,71,76429.43,5426489.53
+2026-09-01,Washing Machine,Home Appliances,66,24603.62,1623838.92
+2026-09-01,Dishwasher,Home Appliances,18,40636.74,731461.32
+2026-09-01,Vacuum Cleaner,Home Appliances,36,5019.7,180709.2
+2026-09-01,Robot Vacuum,Home Appliances,80,9827.22,786177.6
+2026-09-01,Water Purifier,Home Appliances,42,11986.06,503414.52
+2026-09-01,Iron,Personal Care & Fitness,19,75770.78,1439644.82
+2026-09-01,Hair Dryer,Personal Care & Fitness,74,38784.79,2870074.46
+2026-09-01,Hair Straightener,Personal Care & Fitness,61,100679.66,6141459.26
+2026-09-01,Electric Shaver,Personal Care & Fitness,8,7512.08,60096.64
+2026-09-01,Trimmer,Personal Care & Fitness,66,67876.12,4479823.92
+2026-09-01,Fitness Treadmill,Personal Care & Fitness,74,118200.02,8746801.48
+2026-09-01,Exercise Bike,Personal Care & Fitness,23,109496.83,2518427.09
+2026-09-01,Yoga Mat,Personal Care & Fitness,29,63657.46,1846066.34
+2026-09-01,Dumbbell Set,Personal Care & Fitness,16,12203.3,195252.8
+2026-09-01,Bluetooth Tracker,Personal Care & Fitness,26,124532.04,3237833.04
+2026-09-01,Smart Doorbell,Personal Care & Fitness,14,7872.46,110214.44
+2026-09-01,Security Camera,Personal Care & Fitness,65,122757.01,7979205.65
+2026-09-01,Smart Lock,Personal Care & Fitness,8,13411.43,107291.44
+2026-09-01,Power Strip,Smart Home,32,43219.66,1383029.12
+2026-09-01,Surge Protector,Smart Home,57,35713.4,2035663.8
+2026-09-01,Laptop Stand,Smart Home,67,115652.76,7748734.92
+2026-09-01,Phone Stand,Smart Home,16,114093.32,1825493.12
+2026-09-01,Desk Organizer,Smart Home,44,56882.26,2502819.44
+2026-10-01,Laptop Pro,Computing,10,126208.89,1262088.9
+2026-10-01,Laptop Air,Computing,42,1137.13,47759.46
+2026-10-01,Gaming Laptop,Computing,25,104432.46,2610811.5
+2026-10-01,Chromebook,Computing,71,35272.33,2504335.43
+2026-10-01,Desktop PC,Computing,13,22206.42,288683.46
+2026-10-01,Monitor 24,Computing,47,36312.24,1706675.28
+2026-10-01,Monitor 27,Computing,90,129446.43,11650178.7
+2026-10-01,Mechanical Keyboard,Computing,19,81376.01,1546144.19
+2026-10-01,Wireless Keyboard,Computing,45,55380.2,2492109.0
+2026-10-01,Gaming Mouse,Computing,25,102976.57,2574414.25
+2026-10-01,Wireless Mouse,Computing,68,122161.82,8307003.76
+2026-10-01,Webcam HD,Computing,33,125684.62,4147592.46
+2026-10-01,USB Microphone,Computing,21,33149.65,696142.65
+2026-10-01,Headphones,Computing,17,114353.7,1944012.9
+2026-10-01,Gaming Headset,Computing,36,66170.37,2382133.32
+2026-10-01,Bluetooth Speaker,Computing,24,56129.95,1347118.8
+2026-10-01,Soundbar,Computing,15,66501.23,997518.45
+2026-10-01,Smartphone Pro,Mobile & Audio,76,121330.31,9221103.56
+2026-10-01,Smartphone Lite,Mobile & Audio,81,83905.31,6796330.11
+2026-10-01,Budget Smartphone,Mobile & Audio,31,21401.09,663433.79
+2026-10-01,Tablet Pro,Mobile & Audio,57,58764.62,3349583.34
+2026-10-01,Tablet Air,Mobile & Audio,12,127645.9,1531750.8
+2026-10-01,Smartwatch,Mobile & Audio,66,124777.6,8235321.6
+2026-10-01,Fitness Band,Mobile & Audio,77,14633.97,1126815.69
+2026-10-01,Wireless Earbuds,Mobile & Audio,79,17498.34,1382368.86
+2026-10-01,Power Bank,Mobile & Audio,69,31810.32,2194912.08
+2026-10-01,Fast Charger,Accessories,51,102557.94,5230454.94
+2026-10-01,USB-C Cable,Accessories,62,83828.24,5197350.88
+2026-10-01,HDMI Cable,Accessories,57,9913.19,565051.83
+2026-10-01,External SSD,Accessories,81,18695.13,1514305.53
+2026-10-01,External HDD,Accessories,80,46979.57,3758365.6
+2026-10-01,USB Flash Drive,Accessories,46,26691.53,1227810.38
+2026-10-01,Memory Card,Accessories,40,58459.97,2338398.8
+2026-10-01,WiFi Router,Accessories,71,25625.75,1819428.25
+2026-10-01,Mesh Router,Accessories,17,41424.43,704215.31
+2026-10-01,Network Switch,Accessories,55,92470.29,5085865.95
+2026-10-01,Printer,Office & Imaging,39,63796.8,2488075.2
+2026-10-01,Ink Cartridge,Office & Imaging,37,41093.61,1520463.57
+2026-10-01,Laser Printer,Office & Imaging,28,134572.04,3768017.12
+2026-10-01,Scanner,Office & Imaging,12,118483.74,1421804.88
+2026-10-01,Projector,Office & Imaging,46,117881.97,5422570.62
+2026-10-01,Projector Screen,Office & Imaging,52,70209.36,3650886.72
+2026-10-01,Graphics Tablet,Office & Imaging,10,55919.41,559194.1
+2026-10-01,Digital Camera,Office & Imaging,76,30951.54,2352317.04
+2026-10-01,Action Camera,Office & Imaging,46,9786.19,450164.74
+2026-10-01,Camera Lens,Office & Imaging,30,113857.2,3415716.0
+2026-10-01,Tripod,Office & Imaging,25,15016.49,375412.25
+2026-10-01,Camera Bag,Office & Imaging,57,124156.66,7076929.62
+2026-10-01,Smart TV 43,Office & Imaging,91,33185.31,3019863.21
+2026-10-01,Smart TV 55,Home Entertainment,67,55404.94,3712130.98
+2026-10-01,Smart TV 65,Home Entertainment,75,35780.31,2683523.25
+2026-10-01,Streaming Stick,Home Entertainment,11,55879.29,614672.19
+2026-10-01,Game Console,Home Entertainment,47,55004.1,2585192.7
+2026-10-01,Gaming Controller,Home Entertainment,78,29495.41,2300641.98
+2026-10-01,VR Headset,Home Entertainment,22,73036.61,1606805.42
+2026-10-01,Office Chair,Home Entertainment,50,13294.12,664706.0
+2026-10-01,Gaming Chair,Home Entertainment,39,77447.31,3020445.09
+2026-10-01,Standing Desk,Furniture & Lighting,37,31392.19,1161511.03
+2026-10-01,Study Desk,Furniture & Lighting,29,122822.73,3561859.17
+2026-10-01,Bookshelf,Furniture & Lighting,70,22663.72,1586460.4
+2026-10-01,Desk Lamp,Furniture & Lighting,72,17780.96,1280229.12
+2026-10-01,Table Lamp,Furniture & Lighting,85,11289.55,959611.75
+2026-10-01,Ceiling Light,Furniture & Lighting,30,82161.0,2464830.0
+2026-10-01,Smart Bulb,Furniture & Lighting,45,24529.1,1103809.5
+2026-10-01,Air Purifier,Home Appliances,24,73234.19,1757620.56
+2026-10-01,Air Cooler,Home Appliances,83,84781.3,7036847.9
+2026-10-01,Electric Fan,Home Appliances,59,51143.19,3017448.21
+2026-10-01,Room Heater,Home Appliances,58,54750.19,3175511.02
+2026-10-01,Microwave Oven,Home Appliances,86,27546.6,2369007.6
+2026-10-01,Electric Kettle,Home Appliances,77,83308.28,6414737.56
+2026-10-01,Coffee Maker,Home Appliances,37,5394.97,199613.89
+2026-10-01,Blender,Home Appliances,46,86989.55,4001519.3
+2026-10-01,Mixer Grinder,Home Appliances,57,70047.57,3992711.49
+2026-10-01,Toaster,Home Appliances,22,54473.23,1198411.06
+2026-10-01,Rice Cooker,Home Appliances,62,14366.98,890752.76
+2026-10-01,Air Fryer,Home Appliances,8,127584.52,1020676.16
+2026-10-01,Refrigerator,Home Appliances,33,38150.36,1258961.88
+2026-10-01,Washing Machine,Home Appliances,12,17088.15,205057.8
+2026-10-01,Dishwasher,Home Appliances,24,106663.16,2559915.84
+2026-10-01,Vacuum Cleaner,Home Appliances,36,76161.91,2741828.76
+2026-10-01,Robot Vacuum,Home Appliances,77,16305.19,1255499.63
+2026-10-01,Water Purifier,Home Appliances,23,98814.33,2272729.59
+2026-10-01,Iron,Personal Care & Fitness,11,12060.4,132664.4
+2026-10-01,Hair Dryer,Personal Care & Fitness,14,45990.66,643869.24
+2026-10-01,Hair Straightener,Personal Care & Fitness,23,26903.85,618788.55
+2026-10-01,Electric Shaver,Personal Care & Fitness,73,84983.05,6203762.65
+2026-10-01,Trimmer,Personal Care & Fitness,77,92662.45,7135008.65
+2026-10-01,Fitness Treadmill,Personal Care & Fitness,52,5363.9,278922.8
+2026-10-01,Exercise Bike,Personal Care & Fitness,11,129587.82,1425466.02
+2026-10-01,Yoga Mat,Personal Care & Fitness,43,32638.5,1403455.5
+2026-10-01,Dumbbell Set,Personal Care & Fitness,46,111657.92,5136264.32
+2026-10-01,Bluetooth Tracker,Personal Care & Fitness,14,40909.04,572726.56
+2026-10-01,Smart Doorbell,Personal Care & Fitness,41,84771.9,3475647.9
+2026-10-01,Security Camera,Personal Care & Fitness,14,50283.0,703962.0
+2026-10-01,Smart Lock,Personal Care & Fitness,41,98902.7,4055010.7
+2026-10-01,Power Strip,Smart Home,54,4477.37,241777.98
+2026-10-01,Surge Protector,Smart Home,16,12795.97,204735.52
+2026-10-01,Laptop Stand,Smart Home,81,58639.32,4749784.92
+2026-10-01,Phone Stand,Smart Home,34,14422.9,490378.6
+2026-10-01,Desk Organizer,Smart Home,22,128139.71,2819073.62
+2026-11-01,Laptop Pro,Computing,28,39404.59,1103328.52
+2026-11-01,Laptop Air,Computing,23,40846.93,939479.39
+2026-11-01,Gaming Laptop,Computing,61,93980.92,5732836.12
+2026-11-01,Chromebook,Computing,74,79813.05,5906165.7
+2026-11-01,Desktop PC,Computing,45,77700.12,3496505.4
+2026-11-01,Monitor 24,Computing,73,66516.97,4855738.81
+2026-11-01,Monitor 27,Computing,29,71603.04,2076488.16
+2026-11-01,Mechanical Keyboard,Computing,85,12365.59,1051075.15
+2026-11-01,Wireless Keyboard,Computing,58,75648.98,4387640.84
+2026-11-01,Gaming Mouse,Computing,19,107294.21,2038589.99
+2026-11-01,Wireless Mouse,Computing,101,111786.99,11290485.99
+2026-11-01,Webcam HD,Computing,17,33465.5,568913.5
+2026-11-01,USB Microphone,Computing,41,13265.74,543895.34
+2026-11-01,Headphones,Computing,81,124264.68,10065439.08
+2026-11-01,Gaming Headset,Computing,93,50680.57,4713293.01
+2026-11-01,Bluetooth Speaker,Computing,43,13526.87,581655.41
+2026-11-01,Soundbar,Computing,54,123417.83,6664562.82
+2026-11-01,Smartphone Pro,Mobile & Audio,62,2826.52,175244.24
+2026-11-01,Smartphone Lite,Mobile & Audio,39,114918.75,4481831.25
+2026-11-01,Budget Smartphone,Mobile & Audio,82,85437.1,7005842.2
+2026-11-01,Tablet Pro,Mobile & Audio,61,16562.7,1010324.7
+2026-11-01,Tablet Air,Mobile & Audio,60,113432.44,6805946.4
+2026-11-01,Smartwatch,Mobile & Audio,43,128801.64,5538470.52
+2026-11-01,Fitness Band,Mobile & Audio,11,86486.51,951351.61
+2026-11-01,Wireless Earbuds,Mobile & Audio,63,57455.86,3619719.18
+2026-11-01,Power Bank,Mobile & Audio,92,56437.66,5192264.72
+2026-11-01,Fast Charger,Accessories,70,99126.25,6938837.5
+2026-11-01,USB-C Cable,Accessories,11,42647.52,469122.72
+2026-11-01,HDMI Cable,Accessories,35,114831.41,4019099.35
+2026-11-01,External SSD,Accessories,20,130785.08,2615701.6
+2026-11-01,External HDD,Accessories,97,32830.3,3184539.1
+2026-11-01,USB Flash Drive,Accessories,34,120032.09,4081091.06
+2026-11-01,Memory Card,Accessories,25,91855.61,2296390.25
+2026-11-01,WiFi Router,Accessories,54,120883.91,6527731.14
+2026-11-01,Mesh Router,Accessories,14,126607.09,1772499.26
+2026-11-01,Network Switch,Accessories,69,22930.75,1582221.75
+2026-11-01,Printer,Office & Imaging,59,21683.13,1279304.67
+2026-11-01,Ink Cartridge,Office & Imaging,91,4943.42,449851.22
+2026-11-01,Laser Printer,Office & Imaging,12,116984.41,1403812.92
+2026-11-01,Scanner,Office & Imaging,31,55513.81,1720928.11
+2026-11-01,Projector,Office & Imaging,70,69399.15,4857940.5
+2026-11-01,Projector Screen,Office & Imaging,40,94999.08,3799963.2
+2026-11-01,Graphics Tablet,Office & Imaging,81,63813.38,5168883.78
+2026-11-01,Digital Camera,Office & Imaging,25,80550.43,2013760.75
+2026-11-01,Action Camera,Office & Imaging,59,40336.83,2379872.97
+2026-11-01,Camera Lens,Office & Imaging,25,4871.81,121795.25
+2026-11-01,Tripod,Office & Imaging,73,123073.51,8984366.23
+2026-11-01,Camera Bag,Office & Imaging,33,34900.88,1151729.04
+2026-11-01,Smart TV 43,Office & Imaging,84,71684.56,6021503.04
+2026-11-01,Smart TV 55,Home Entertainment,76,94848.26,7208467.76
+2026-11-01,Smart TV 65,Home Entertainment,9,26795.17,241156.53
+2026-11-01,Streaming Stick,Home Entertainment,37,94288.56,3488676.72
+2026-11-01,Game Console,Home Entertainment,50,107508.14,5375407.0
+2026-11-01,Gaming Controller,Home Entertainment,28,123920.18,3469765.04
+2026-11-01,VR Headset,Home Entertainment,80,46526.11,3722088.8
+2026-11-01,Office Chair,Home Entertainment,59,82467.43,4865578.37
+2026-11-01,Gaming Chair,Home Entertainment,58,130913.7,7592994.6
+2026-11-01,Standing Desk,Furniture & Lighting,58,88079.24,5108595.92
+2026-11-01,Study Desk,Furniture & Lighting,33,10087.76,332896.08
+2026-11-01,Bookshelf,Furniture & Lighting,67,124125.83,8316430.61
+2026-11-01,Desk Lamp,Furniture & Lighting,23,135161.24,3108708.52
+2026-11-01,Table Lamp,Furniture & Lighting,15,109833.93,1647508.95
+2026-11-01,Ceiling Light,Furniture & Lighting,44,124140.8,5462195.2
+2026-11-01,Smart Bulb,Furniture & Lighting,12,96419.04,1157028.48
+2026-11-01,Air Purifier,Home Appliances,42,43061.1,1808566.2
+2026-11-01,Air Cooler,Home Appliances,79,102748.02,8117093.58
+2026-11-01,Electric Fan,Home Appliances,74,116213.47,8599796.78
+2026-11-01,Room Heater,Home Appliances,74,102573.13,7590411.62
+2026-11-01,Microwave Oven,Home Appliances,38,98084.72,3727219.36
+2026-11-01,Electric Kettle,Home Appliances,50,127480.91,6374045.5
+2026-11-01,Coffee Maker,Home Appliances,66,15232.55,1005348.3
+2026-11-01,Blender,Home Appliances,77,121040.13,9320090.01
+2026-11-01,Mixer Grinder,Home Appliances,55,106515.32,5858342.6
+2026-11-01,Toaster,Home Appliances,77,51322.11,3951802.47
+2026-11-01,Rice Cooker,Home Appliances,37,123148.33,4556488.21
+2026-11-01,Air Fryer,Home Appliances,19,44044.77,836850.63
+2026-11-01,Refrigerator,Home Appliances,66,130959.3,8643313.8
+2026-11-01,Washing Machine,Home Appliances,26,11358.52,295321.52
+2026-11-01,Dishwasher,Home Appliances,50,131920.59,6596029.5
+2026-11-01,Vacuum Cleaner,Home Appliances,19,9310.43,176898.17
+2026-11-01,Robot Vacuum,Home Appliances,63,29796.19,1877159.97
+2026-11-01,Water Purifier,Home Appliances,87,65118.35,5665296.45
+2026-11-01,Iron,Personal Care & Fitness,39,109289.14,4262276.46
+2026-11-01,Hair Dryer,Personal Care & Fitness,12,26301.96,315623.52
+2026-11-01,Hair Straightener,Personal Care & Fitness,66,39634.66,2615887.56
+2026-11-01,Electric Shaver,Personal Care & Fitness,81,108452.44,8784647.64
+2026-11-01,Trimmer,Personal Care & Fitness,47,13195.46,620186.62
+2026-11-01,Fitness Treadmill,Personal Care & Fitness,47,59810.71,2811103.37
+2026-11-01,Exercise Bike,Personal Care & Fitness,67,6491.11,434904.37
+2026-11-01,Yoga Mat,Personal Care & Fitness,80,3131.15,250492.0
+2026-11-01,Dumbbell Set,Personal Care & Fitness,10,27137.23,271372.3
+2026-11-01,Bluetooth Tracker,Personal Care & Fitness,79,36217.68,2861196.72
+2026-11-01,Smart Doorbell,Personal Care & Fitness,53,18856.62,999400.86
+2026-11-01,Security Camera,Personal Care & Fitness,12,24047.76,288573.12
+2026-11-01,Smart Lock,Personal Care & Fitness,54,43526.58,2350435.32
+2026-11-01,Power Strip,Smart Home,76,50266.44,3820249.44
+2026-11-01,Surge Protector,Smart Home,48,54839.92,2632316.16
+2026-11-01,Laptop Stand,Smart Home,96,27402.46,2630636.16
+2026-11-01,Phone Stand,Smart Home,30,56510.62,1695318.6
+2026-11-01,Desk Organizer,Smart Home,12,19466.97,233603.64
+2026-12-01,Laptop Pro,Computing,77,24677.56,1900172.12
+2026-12-01,Laptop Air,Computing,62,6363.02,394507.24
+2026-12-01,Gaming Laptop,Computing,73,82075.35,5991500.55
+2026-12-01,Chromebook,Computing,73,93943.12,6857847.76
+2026-12-01,Desktop PC,Computing,48,97964.85,4702312.8
+2026-12-01,Monitor 24,Computing,65,79547.07,5170559.55
+2026-12-01,Monitor 27,Computing,10,107376.08,1073760.8
+2026-12-01,Mechanical Keyboard,Computing,53,93797.19,4971251.07
+2026-12-01,Wireless Keyboard,Computing,52,93861.47,4880796.44
+2026-12-01,Gaming Mouse,Computing,58,16579.58,961615.64
+2026-12-01,Wireless Mouse,Computing,49,18647.35,913720.15
+2026-12-01,Webcam HD,Computing,85,31928.32,2713907.2
+2026-12-01,USB Microphone,Computing,44,30339.12,1334921.28
+2026-12-01,Headphones,Computing,84,6831.42,573839.28
+2026-12-01,Gaming Headset,Computing,9,70790.37,637113.33
+2026-12-01,Bluetooth Speaker,Computing,87,15015.78,1306372.86
+2026-12-01,Soundbar,Computing,19,70782.39,1344865.41
+2026-12-01,Smartphone Pro,Mobile & Audio,21,12490.79,262306.59
+2026-12-01,Smartphone Lite,Mobile & Audio,92,93194.68,8573910.56
+2026-12-01,Budget Smartphone,Mobile & Audio,75,65553.37,4916502.75
+2026-12-01,Tablet Pro,Mobile & Audio,47,7137.86,335479.42
+2026-12-01,Tablet Air,Mobile & Audio,18,47022.46,846404.28
+2026-12-01,Smartwatch,Mobile & Audio,12,120404.96,1444859.52
+2026-12-01,Fitness Band,Mobile & Audio,38,101943.39,3873848.82
+2026-12-01,Wireless Earbuds,Mobile & Audio,38,70538.77,2680473.26
+2026-12-01,Power Bank,Mobile & Audio,36,14495.29,521830.44
+2026-12-01,Fast Charger,Accessories,48,59785.13,2869686.24
+2026-12-01,USB-C Cable,Accessories,57,60026.63,3421517.91
+2026-12-01,HDMI Cable,Accessories,22,103117.91,2268594.02
+2026-12-01,External SSD,Accessories,111,108143.31,12003907.41
+2026-12-01,External HDD,Accessories,94,23256.27,2186089.38
+2026-12-01,USB Flash Drive,Accessories,45,121727.97,5477758.65
+2026-12-01,Memory Card,Accessories,56,59857.47,3352018.32
+2026-12-01,WiFi Router,Accessories,86,108634.16,9342537.76
+2026-12-01,Mesh Router,Accessories,48,20339.64,976302.72
+2026-12-01,Network Switch,Accessories,15,61693.82,925407.3
+2026-12-01,Printer,Office & Imaging,92,44381.91,4083135.72
+2026-12-01,Ink Cartridge,Office & Imaging,77,119419.75,9195320.75
+2026-12-01,Laser Printer,Office & Imaging,57,106233.89,6055331.73
+2026-12-01,Scanner,Office & Imaging,51,107169.16,5465627.16
+2026-12-01,Projector,Office & Imaging,73,37871.36,2764609.28
+2026-12-01,Projector Screen,Office & Imaging,85,55321.49,4702326.65
+2026-12-01,Graphics Tablet,Office & Imaging,77,86327.92,6647249.84
+2026-12-01,Digital Camera,Office & Imaging,86,80146.67,6892613.62
+2026-12-01,Action Camera,Office & Imaging,51,23993.02,1223644.02
+2026-12-01,Camera Lens,Office & Imaging,15,53671.03,805065.45
+2026-12-01,Tripod,Office & Imaging,50,84710.34,4235517.0
+2026-12-01,Camera Bag,Office & Imaging,84,12587.52,1057351.68
+2026-12-01,Smart TV 43,Office & Imaging,47,14758.02,693626.94
+2026-12-01,Smart TV 55,Home Entertainment,11,77735.05,855085.55
+2026-12-01,Smart TV 65,Home Entertainment,51,58186.79,2967526.29
+2026-12-01,Streaming Stick,Home Entertainment,100,15073.1,1507310.0
+2026-12-01,Game Console,Home Entertainment,54,48944.88,2643023.52
+2026-12-01,Gaming Controller,Home Entertainment,38,100380.79,3814470.02
+2026-12-01,VR Headset,Home Entertainment,85,9414.39,800223.15
+2026-12-01,Office Chair,Home Entertainment,63,87700.11,5525106.93
+2026-12-01,Gaming Chair,Home Entertainment,44,96928.74,4264864.56
+2026-12-01,Standing Desk,Furniture & Lighting,10,116750.23,1167502.3
+2026-12-01,Study Desk,Furniture & Lighting,77,127056.98,9783387.46
+2026-12-01,Bookshelf,Furniture & Lighting,16,77294.06,1236704.96
+2026-12-01,Desk Lamp,Furniture & Lighting,89,25356.55,2256732.95
+2026-12-01,Table Lamp,Furniture & Lighting,34,107061.45,3640089.3
+2026-12-01,Ceiling Light,Furniture & Lighting,84,27282.62,2291740.08
+2026-12-01,Smart Bulb,Furniture & Lighting,29,72302.78,2096780.62
+2026-12-01,Air Purifier,Home Appliances,15,17610.45,264156.75
+2026-12-01,Air Cooler,Home Appliances,22,128911.61,2836055.42
+2026-12-01,Electric Fan,Home Appliances,71,67656.31,4803598.01
+2026-12-01,Room Heater,Home Appliances,11,22395.32,246348.52
+2026-12-01,Microwave Oven,Home Appliances,53,8214.26,435355.78
+2026-12-01,Electric Kettle,Home Appliances,89,77399.69,6888572.41
+2026-12-01,Coffee Maker,Home Appliances,28,28090.0,786520.0
+2026-12-01,Blender,Home Appliances,72,18897.67,1360632.24
+2026-12-01,Mixer Grinder,Home Appliances,86,129089.71,11101715.06
+2026-12-01,Toaster,Home Appliances,72,97240.23,7001296.56
+2026-12-01,Rice Cooker,Home Appliances,91,64279.71,5849453.61
+2026-12-01,Air Fryer,Home Appliances,49,114470.7,5609064.3
+2026-12-01,Refrigerator,Home Appliances,41,137868.06,5652590.46
+2026-12-01,Washing Machine,Home Appliances,79,86905.81,6865558.99
+2026-12-01,Dishwasher,Home Appliances,25,85050.68,2126267.0
+2026-12-01,Vacuum Cleaner,Home Appliances,47,104156.67,4895363.49
+2026-12-01,Robot Vacuum,Home Appliances,78,22134.56,1726495.68
+2026-12-01,Water Purifier,Home Appliances,75,27436.06,2057704.5
+2026-12-01,Iron,Personal Care & Fitness,42,100860.05,4236122.1
+2026-12-01,Hair Dryer,Personal Care & Fitness,74,88702.15,6563959.1
+2026-12-01,Hair Straightener,Personal Care & Fitness,86,105082.49,9037094.14
+2026-12-01,Electric Shaver,Personal Care & Fitness,70,138372.72,9686090.4
+2026-12-01,Trimmer,Personal Care & Fitness,20,15628.05,312561.0
+2026-12-01,Fitness Treadmill,Personal Care & Fitness,85,8942.14,760081.9
+2026-12-01,Exercise Bike,Personal Care & Fitness,26,44803.43,1164889.18
+2026-12-01,Yoga Mat,Personal Care & Fitness,31,108157.59,3352885.29
+2026-12-01,Dumbbell Set,Personal Care & Fitness,44,5608.8,246787.2
+2026-12-01,Bluetooth Tracker,Personal Care & Fitness,66,133647.36,8820725.76
+2026-12-01,Smart Doorbell,Personal Care & Fitness,41,113980.55,4673202.55
+2026-12-01,Security Camera,Personal Care & Fitness,68,122919.07,8358496.76
+2026-12-01,Smart Lock,Personal Care & Fitness,43,93411.62,4016699.66
+2026-12-01,Power Strip,Smart Home,44,126585.5,5569762.0
+2026-12-01,Surge Protector,Smart Home,30,8299.6,248988.0
+2026-12-01,Laptop Stand,Smart Home,86,135765.4,11675824.4
+2026-12-01,Phone Stand,Smart Home,78,36599.42,2854754.76
+2026-12-01,Desk Organizer,Smart Home,63,57800.05,3641403.15

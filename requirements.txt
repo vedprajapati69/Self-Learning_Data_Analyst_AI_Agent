@@ -1,0 +1,8 @@
+pandas
+sqlalchemy
+python-dotenv
+streamlit
+plotly
+langchain
+langchain-openai
+langgraph
